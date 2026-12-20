@@ -26,6 +26,8 @@ def views(r): return ['all'] + r['m']
 def ranked(): return re.findall(r'^(\d{9,})', (H/'picks.txt').read_text(), re.M)
 def pins(c):
     m = re.search(rf'^@{c} (.+)$', (H/'picks.txt').read_text(), re.M); return m[1].split() if m else []
+def shot(i):   # 大きな枠に使うスクショが何枚目か（指定がなければ1枚目）
+    m = re.search(rf'^@shot {i} (\d+)', (H/'picks.txt').read_text(), re.M); return int(m[1]) if m else 1
 def top(apps, A, v, n, fill=True, pin=()):
     """表示対象 v の中で、売れ筋順に n 本"""
     by = {a[0]: a for a in apps if v in views(A[a[0]])}
