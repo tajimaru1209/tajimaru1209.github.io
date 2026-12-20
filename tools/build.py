@@ -63,16 +63,16 @@ def feat(a, v):
     im = lambda f, l='': f'<img {l} src="img/{i}-{f}.jpg" alt="{h(short(r["ja"] if f=="s" else r["en"]))}" width="600" height="1300" loading="lazy">'
     shots = im('s', 'lang="ja"') + im('e', 'lang="en"') if f'{i}-e.jpg' in r['img'] else im('s') if f'{i}-s.jpg' in r['img'] else ''
     return f'<li data-v="{" ".join(v)}"><a href="{link(i,r)}"><div class="txt"><img src="img/{i}.jpg" alt="" width="64" height="64" loading="lazy"><b>{name(r)}</b><i>{t(ja,en)}</i></div><div class="phone">{shots}</div></a></li>'
-nav = secs = first = ''
+nav = secs = first = ''   # カテゴリの見出しとメニューは、日本語画面でも英語で出す（日本語名は検索にだけ使う）
 for c in cats:
     v, n = count(c['apps'])
-    nav += f'<a href="#{c["id"]}" data-v="{v}">{t(c["ja"],c["en"])} <small>{n}</small></a>'
+    nav += f'<a href="#{c["id"]}" data-v="{v}">{h(c["en"])} <small>{n}</small></a>'
     subs = ''
     for (sj, se), ap in c['subs']:
         sv, sn = count(ap, '{}本', '{} apps')
         pv = ''.join(f'<img data-v="{" ".join(x)}" src="img/{a[0]}.jpg" alt="" width="40" height="40" loading="lazy">' for a, x in common.pick(ap, A, 6))
         subs += f'<details data-v="{sv}"><summary><h3>{t(sj,se)}</h3><em>{pv}</em><small>{sn}</small></summary><ul class="rows">{"".join(map(row,ap))}</ul></details>'
-    sec = f'''<section id="{c["id"]}" data-v="{v}" style="--c:{c["color"]}"><div class="stage"><header><h2>{t(c["ja"],c["en"])}</h2><p>{t(c["dja"],c["den"])}</p></header><ul class="feat">{"".join(feat(a,x) for a, x in common.pick(c["apps"], A, 3, pin=c["pins"]))}</ul></div><div class="subs">{subs}</div></section>\n'''
+    sec = f'''<section id="{c["id"]}" data-v="{v}" style="--c:{c["color"]}"><div class="stage"><header><h2>{h(c["en"])}</h2><p>{t(c["dja"],c["den"])}</p></header><ul class="feat">{"".join(feat(a,x) for a, x in common.pick(c["apps"], A, 3, pin=c["pins"]))}</ul></div><div class="subs">{subs}</div></section>\n'''
     if first: secs += sec
     else: first = sec   # 先頭のカテゴリは冒頭のすぐ下に置く
 every = [a for c in cats for a in c['apps']]
