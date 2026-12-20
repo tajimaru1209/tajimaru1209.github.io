@@ -71,8 +71,10 @@ footer{background:#111;color:#fff;padding:56px var(--g);display:flex;flex-wrap:w
 @media(min-width:761px) and (max-width:900px){.sns{gap:0 12px;font-size:14px}.wall{translate:44px 0}}
 @media(max-width:900px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
-.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:76px 0 0;gap:26px}.sns{position:static;font-size:16px}.hero>div:first-child{padding:0}.hero h1,.hero p,.hero .sns{margin-inline:var(--g)}.hero p{margin-top:8px}
-.wall{justify-content:center;grid-template-columns:repeat(7,72px);gap:14px;margin:0;height:110px;transform:rotate(-8deg) scale(1.08)}.wall img{width:72px;height:72px;border-radius:17px}.wall img:nth-child(n+36){display:none}
+.top{padding:8px var(--g)}.top div{background:none;box-shadow:none}.lang button{padding:0;color:var(--ink);font-size:15px}.lang button[aria-pressed=true]{display:none}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:64px 0 18px;gap:12px}.hero>div:first-child{padding:0 var(--g)}.hero h1{font-size:min(11.3vw,60px);line-height:1.16;letter-spacing:-.03em}[data-l=en] .hero h1{font-size:min(10.2vw,60px);line-height:1.08}.hero p{margin-top:10px;font-size:15px}
+.sns{position:static;gap:0 22px;font-size:15px}.sns a{text-decoration:none}
+.wall{grid-template-columns:repeat(13,54px);gap:10px;justify-content:center;margin:0;transform:none}.wall img{width:54px;height:54px;border-radius:13px;box-shadow:none}.wall img:nth-child(n){translate:0 0}.wall img:nth-child(n+14){translate:32px 0}.wall img:nth-child(n+27){display:none}
 .tools{gap:8px}.seg button{padding:0 11px;font-size:13px}
 .feat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:24px;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}.feat li{flex:0 0 76%;scroll-snap-align:start}.phone{height:340px;width:88%}
 .first .stage header p{display:none}.first .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;overflow:visible}.first .txt{display:block;margin-bottom:14px}.first .txt i{display:none}.first .txt b{display:block;font-size:14px;margin-top:8px}.first .phone{width:100%;height:210px;border-radius:16px 16px 0 0;box-shadow:0 0 0 3px #0006}
@@ -99,7 +101,7 @@ footer{background:#111;color:#fff;padding:56px var(--g);display:flex;flex-wrap:w
 <footer><span>Hiroaki Tajima</span><p><a href="https://www.youtube.com/channel/UCO-i-eizSE_jzW7j9y248pw">YouTube</a><a href="https://x.com/tajimajita12">X</a><a href="https://apps.apple.com/developer/id6788194651">App Store</a><a href="mailto:tajimaru1209@gmail.com">tajimaru1209@gmail.com</a></p></footer>
 <script>{
 const R=document.documentElement,$=s=>[...document.querySelectorAll(s)],q=document.getElementById('q');
-const lang=l=>{R.dataset.l=R.lang=l;try{localStorage.lang=l}catch{}for(const x of ['ja','en'])document.getElementById('b-'+x).setAttribute('aria-pressed',x==l);q.placeholder=l=='ja'?'アプリを検索':'Search apps';q.setAttribute('aria-label',q.placeholder);document.title=l=='ja'?'Hiroaki Tajima のアプリ':'Apps by Hiroaki Tajima'};
+const lang=l=>{R.dataset.l=R.lang=l;try{localStorage.lang=l}catch{}for(const x of ['ja','en'])document.getElementById('b-'+x).setAttribute('aria-pressed',x==l);q.setAttribute('aria-label',l=='ja'?'アプリを検索':'Search apps');q.placeholder=innerWidth<761?(l=='ja'?'検索':'Search'):q.ariaLabel;document.title=l=='ja'?'Hiroaki Tajima のアプリ':'Apps by Hiroaki Tajima'};
 for(const x of ['ja','en'])document.getElementById('b-'+x).onclick=()=>lang(x);lang(R.dataset.l);
 const norm=x=>x.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
 const word=x=>/^[a-z0-9]/.test(x)?(e=>t=>e.test(t))(new RegExp('(^|[^a-z0-9])'+x.replace(/[^a-z0-9]/g,'\\$&'))):t=>t.includes(x);
