@@ -54,15 +54,20 @@ for i, s in sorted(D.items()):
     pair[i] = a, b
 for c in common.load(out)[0]:   # 大きく見せるアプリだけスクショも取る
     for (i, *_), _ in common.pick(c['apps'], out, 3, pin=c['pins']):
+        if (H/'shots'/f'{i}.jpg').exists():   # 手元で用意した画像があれば、App Storeの画像より優先する
+            out[i]['img'][f'{i}-s.jpg'] = f'shots/{i}.jpg'; continue
         n = common.shot(i)   # 指定の枚数まで無ければ1枚目に戻す
         sj, se = [(u[n-1:n] or u[:1] or [None])[0] for u in (x['screenshotUrls'] or x['ipadScreenshotUrls'] for x in pair[i])]
         if sj: out[i]['img'][f'{i}-s.jpg'] = size(sj, '600x1300')
         if sj and se and sj != se: out[i]['img'][f'{i}-e.jpg'] = size(se, '600x1300')
 for i, r in out.items():
     o = old.get(i, {}).get('img', {})
-    jobs += [(IMG/f, u) for f, u in r['img'].items() if o.get(f) != u or not (IMG/f).exists()]
+    jobs += [(IMG/f, u) for f, u in r['img'].items() if u.startswith('http') and (o.get(f) != u or not (IMG/f).exists())]
 with ThreadPoolExecutor(6) as p: data = list(p.map(lambda t: get(t[1]), jobs))
 for (f, _), b in zip(jobs, data): f.write_bytes(b)
+for r in out.values():
+    for f, u in r['img'].items():
+        if not u.startswith('http'): (IMG/f).write_bytes((H/u).read_bytes())
 keep = {f for r in out.values() for f in r['img']}
 for f in IMG.glob('*.jpg'):
     if f.name not in keep: f.unlink()
