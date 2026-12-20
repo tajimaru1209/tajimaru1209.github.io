@@ -34,45 +34,7 @@
 6846359412|英語の社内用語をふつうの言葉に|Turn office jargon into plain English
 6849017586|型から作る漫才の台本|Write a manzai comedy script from proven patterns
 6849367620|印鑑を押す位置が、書類ごとに図で分かる|Where to stamp your seal on Japanese documents
-# exam|資格・検定|Exam prep|#0b4f6c|国家資格から技能検定まで。通勤や休憩の3分で解ける一問一答。|Question drills for Japanese licences and trade certifications, in Japanese.
-## 海・空・無線|Sea, air and radio
-6837648058|海事代理士試験を一問一答で|Maritime procedure agent exam
-6842212089|ボート免許 1級・2級の学科|Boat licence, class 1 and 2
-6843238548|四級・五級海技士（航海）の要点カード|Deck officer written exam cards
-6842426999|一等・二等航空整備士などの学科|Aircraft maintenance written exams
-6843629113|二等無人航空機操縦士の学科|Drone pilot written exam
-6844010463|1総通・2総通・3総通の対策|General radio operator exams
-## 安全・現場の免許|Safety and site work
-6842404685|職場巡視の場面で学ぶ第一種・第二種|Health officer exam, taught through workplace rounds
-6841913488|労働安全コンサルタント試験|Occupational safety consultant exam
-6842486441|第一種・第二種の作業環境測定士|Working environment measurement exam
-6843493848|二級ボイラー技士の学科|Boiler engineer, class 2
-6843366399|高圧ガス製造保安責任者 乙種|High-pressure gas safety, class B
-6843357159|ガス溶接作業主任者の試験|Gas welding supervisor exam
-6843373618|エックス線作業主任者の試験|X-ray work supervisor exam
-6843244718|林業架線作業主任者の試験|Forestry cableway supervisor exam
-6843251445|揚貨装置運転士の学科|Cargo gear operator exam
-6843268081|砂利採取業務主任者の試験|Gravel extraction supervisor exam
-6843640437|消防団の操法を、番員ごとに覚える|Volunteer fire brigade drills, role by role
-## 建築・設備・技術|Building and engineering
-6842026480|建築基準適合判定資格者検定|Building code examiner exam
-6841932443|都市再開発の試験対策|Urban redevelopment exam
-6840491388|競売不動産取扱主任者の試験|Auctioned property specialist exam
-6843495449|給水装置工事主任技術者の試験|Water supply works engineer exam
-6842727995|技術士第一次試験の計算問題だけを練習|Calculation drills for the professional engineer exam
-6843033448|UT・PT・MTの一次試験|Non-destructive testing: UT, PT and MT
-6842046246|計量関係法規と計量管理概論|Certified measurer exam
-6842197469|臭気判定士試験の5科目|Odour assessor exam, all five subjects
-## 医療・福祉|Medical and care
-6843567311|臨床工学技士の国家試験|Clinical engineer exam
-6843500167|視能訓練士の国家試験|Orthoptist exam
-6843501291|歯科技工士の国家試験|Dental technician exam
-6843567462|義肢装具士の国家試験|Prosthetist and orthotist exam
-## 接客・キャリア|Service and careers
-6843329029|キャリアコンサルタントの学科|Career consultant written exam
-6844006550|接客販売技能検定の学科|Customer service skills test
-6844027531|ホテル・マネジメント技能検定の学科|Hotel management skills test
-6844069443|菓子製造技能士の学科|Confectionery maker skills test
+
 # learn|学び|Learning|#1f7a4d|漢字、英語、地理、お金。覚え方から工夫した学習アプリ。|Kanji, languages, geography and money, each built around a better way to remember.
 ## 国語・算数|Japanese and maths
 6846621488|2字の熟語を、組み立て方で理解する|Learn kanji compounds by how they are built
@@ -119,6 +81,7 @@
 6843246942|論理的に考える「型」を身につける|Learn the patterns of logical thinking
 6839197854|どこで計算が合わなくなったかが分かる|A finance calculator that shows where your answer went wrong
 6848101989|恋愛初心者の男性が会話を練習する|First-date conversation practice, in Japanese
+
 # play|ゲーム|Games|#c8102e|みんなで1台を回すパーティーゲームから、ひとりで挑む腕試しまで。|Pass-one-phone party games, solo challenges and a few scares.
 ## みんなで遊ぶ|Party games
 6815071536|お題を知らない1人を見つけ出す|Find the one player who doesn't know the word
@@ -155,6 +118,7 @@
 6844120986|G1の歴代優勝馬と血統|Japanese horse racing winners and bloodlines
 6788194649|全国のサウナを巡る本格クイズ|A quiz tour of Japan's saunas
 6788339879|東京・多摩地区のご当地クイズ|Local trivia for western Tokyo
+
 # photo|写真・動画|Photo and video|#6a3df0|撮る、整える、残す。1つの用途に絞ったカメラと編集ツール。|Cameras and editors that each do one thing well.
 ## 変わったカメラ|Unusual cameras
 6816298698|90年代のフィルムカメラで撮る|A pocketful of 90s film cameras
@@ -178,6 +142,7 @@
 ## 描く|Draw
 6818804647|ARで下絵を映して、紙に描く|Trace onto real paper with AR
 6831955447|紙の絵を一本の線のデータに|Turn a drawing into a single plotter line
+
 # life|暮らし・家族|Home and family|#d9480f|家のこと、家族のこと、ペットのこと。毎日の小さな困りごとに。|Small everyday problems at home, with family and with pets.
 ## 家と持ち物|House and belongings
 6816984687|無理なく回せる家の掃除スケジュール|A calm cleaning schedule for your home
@@ -215,6 +180,7 @@
 6816664252|見やすくて速いチップ計算|A calm, fast tip calculator
 6848177017|牛肉の一頭買いの注文表づくり|Plan the cuts when you buy part of a cow
 6849393408|和食と洋食の、並べ方と向き|How to set a Japanese or Western table, in Japanese
+
 # body|健康・スポーツ|Health and sport|#0a7ea4|続ける、測る、整える。体を動かす人の相棒。|Keep going, keep score and measure what you do.
 ## 習慣と健康|Habits and health
 6790421755|三日坊主でも続く、ゆるい習慣アプリ|A forgiving habit tracker, in Japanese
@@ -229,6 +195,7 @@
 6816461658|ピックルボールや卓球のスコアボード|A fast scoreboard for pickleball and more
 6848371339|キャンドルピンとダックピンのスコア表|A score sheet for candlepin and duckpin bowling
 6849035384|蒸し暑さに合わせて走るペースを調整|Adjust your running pace for heat and humidity
+
 # explore|旅・地図|Travel and maps|#8a5a00|昔の風景、ロケ地、宝探し。地図を片手に出かけたくなる。|Old views, film locations and buried finds: reasons to go outside.
 ## 風景を訪ねる|Places and views
 6837234141|昔の航空写真で、あの町の今昔を比べる|Compare Japan's towns with old aerial photos
@@ -239,6 +206,7 @@
 6848701623|金属探知で歩いた場所の記録|A field ledger for metal detecting
 6834963480|カメラを測量用のファインダーに|A field viewfinder for survey work
 6840309265|複雑な駐車標識の残り時間|Decode parking signs and start the clock
+
 # fun|音楽・エンタメ|Music and fun|#b0126b|音で遊ぶ、声で遊ぶ、少しだけ怖がる。役に立たないことも本気で。|Play with sound, get a little spooked, or adopt a rock.
 ## 音楽と言葉|Music and words
 6816422243|描いたものが、そのまま音楽になる|Whatever you draw becomes music
@@ -256,3 +224,43 @@
 6849240232|日常の小さなことを、スポーツ中継のように実況|A sports booth that hypes your everyday wins
 6849242114|壁の向こうの、知らないおっさんの気配と暮らす|Live next to a stranger you only hear, in Japanese
 6848129001|守り抜いた日数を讃えるカウントダウン|A proud countdown to becoming a wizard
+
+# exam|資格・検定|Exam prep|#0b4f6c|国家資格から技能検定まで。通勤や休憩の3分で解ける一問一答。|Question drills for Japanese licences and trade certifications, in Japanese.
+## 海・空・無線|Sea, air and radio
+6837648058|海事代理士試験を一問一答で|Maritime procedure agent exam
+6842212089|ボート免許 1級・2級の学科|Boat licence, class 1 and 2
+6843238548|四級・五級海技士（航海）の要点カード|Deck officer written exam cards
+6842426999|一等・二等航空整備士などの学科|Aircraft maintenance written exams
+6843629113|二等無人航空機操縦士の学科|Drone pilot written exam
+6844010463|1総通・2総通・3総通の対策|General radio operator exams
+## 安全・現場の免許|Safety and site work
+6842404685|職場巡視の場面で学ぶ第一種・第二種|Health officer exam, taught through workplace rounds
+6841913488|労働安全コンサルタント試験|Occupational safety consultant exam
+6842486441|第一種・第二種の作業環境測定士|Working environment measurement exam
+6843493848|二級ボイラー技士の学科|Boiler engineer, class 2
+6843366399|高圧ガス製造保安責任者 乙種|High-pressure gas safety, class B
+6843357159|ガス溶接作業主任者の試験|Gas welding supervisor exam
+6843373618|エックス線作業主任者の試験|X-ray work supervisor exam
+6843244718|林業架線作業主任者の試験|Forestry cableway supervisor exam
+6843251445|揚貨装置運転士の学科|Cargo gear operator exam
+6843268081|砂利採取業務主任者の試験|Gravel extraction supervisor exam
+6843640437|消防団の操法を、番員ごとに覚える|Volunteer fire brigade drills, role by role
+## 建築・設備・技術|Building and engineering
+6842026480|建築基準適合判定資格者検定|Building code examiner exam
+6841932443|都市再開発の試験対策|Urban redevelopment exam
+6840491388|競売不動産取扱主任者の試験|Auctioned property specialist exam
+6843495449|給水装置工事主任技術者の試験|Water supply works engineer exam
+6842727995|技術士第一次試験の計算問題だけを練習|Calculation drills for the professional engineer exam
+6843033448|UT・PT・MTの一次試験|Non-destructive testing: UT, PT and MT
+6842046246|計量関係法規と計量管理概論|Certified measurer exam
+6842197469|臭気判定士試験の5科目|Odour assessor exam, all five subjects
+## 医療・福祉|Medical and care
+6843567311|臨床工学技士の国家試験|Clinical engineer exam
+6843500167|視能訓練士の国家試験|Orthoptist exam
+6843501291|歯科技工士の国家試験|Dental technician exam
+6843567462|義肢装具士の国家試験|Prosthetist and orthotist exam
+## 接客・キャリア|Service and careers
+6843329029|キャリアコンサルタントの学科|Career consultant written exam
+6844006550|接客販売技能検定の学科|Customer service skills test
+6844027531|ホテル・マネジメント技能検定の学科|Hotel management skills test
+6844069443|菓子製造技能士の学科|Confectionery maker skills test
