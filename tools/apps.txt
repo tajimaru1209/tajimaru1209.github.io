@@ -221,7 +221,6 @@
 6842466530|声の偏差値と二つ名を診断|Rate your voice and earn a title
 6816440469|世話のいらない小さな石を飼う|Adopt a tiny rock. It needs nothing
 6846034078|スマホが組合を作ってストに入る|Your phone has joined a union
-6849240232|日常の小さなことを、スポーツ中継のように実況|A sports booth that hypes your everyday wins
 6849242114|壁の向こうの、知らないおっさんの気配と暮らす|Live next to a stranger you only hear, in Japanese
 6848129001|守り抜いた日数を讃えるカウントダウン|A proud countdown to becoming a wizard
 
