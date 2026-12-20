@@ -68,9 +68,10 @@ summary::after{content:"";flex:none;width:10px;height:10px;border:solid var(--in
 .find main{min-height:80vh;padding-top:20px}
 #none{padding:60px var(--g);font-size:20px}
 footer{background:#111;color:#fff;padding:56px var(--g);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}footer p{display:flex;flex-wrap:wrap;gap:8px 28px}footer a{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:761px) and (max-width:900px){.sns{gap:0 12px;font-size:14px}.wall{translate:44px 0}}
 @media(max-width:900px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
-.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:76px 0 0;gap:4px}.sns{position:static;font-size:16px}.hero>div:first-child{padding:0}.hero h1,.hero p,.hero .sns{margin-inline:var(--g)}.hero p{margin-top:8px}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:76px 0 0;gap:26px}.sns{position:static;font-size:16px}.hero>div:first-child{padding:0}.hero h1,.hero p,.hero .sns{margin-inline:var(--g)}.hero p{margin-top:8px}
 .wall{justify-content:center;grid-template-columns:repeat(7,72px);gap:14px;margin:0;height:110px;transform:rotate(-8deg) scale(1.08)}.wall img{width:72px;height:72px;border-radius:17px}.wall img:nth-child(n+36){display:none}
 .tools{gap:8px}.seg button{padding:0 11px;font-size:13px}
 .feat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:24px;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}.feat li{flex:0 0 76%;scroll-snap-align:start}.phone{height:340px;width:88%}
@@ -86,7 +87,7 @@ footer{background:#111;color:#fff;padding:56px var(--g);display:flex;flex-wrap:w
 <main><div class="first">{{FIRST}}</div>
 <div class="more"><h2><span lang="ja">人気</span><span lang="en">Popular</span></h2><ul class="rows">{{HOT}}</ul><h2><span lang="ja">新着</span><span lang="en">New</span></h2><ul class="rows">{{NEW}}</ul></div>
 {{SECS}}<p id="none" hidden><span lang="ja">見つかりませんでした。別の言葉で試してください。</span><span lang="en">No apps found. Try another word.</span></p></main>
-<footer><span>Hiroaki Tajima</span><p>{{LINKS}}</p></footer>
+<footer><span>Hiroaki Tajima</span><p>{{FOOT}}</p></footer>
 <script>{
 const R=document.documentElement,$=s=>[...document.querySelectorAll(s)],q=document.getElementById('q');
 const lang=l=>{R.dataset.l=R.lang=l;try{localStorage.lang=l}catch{}for(const x of ['ja','en'])document.getElementById('b-'+x).setAttribute('aria-pressed',x==l);q.placeholder=l=='ja'?'アプリを検索':'Search apps';q.setAttribute('aria-label',q.placeholder);document.title=l=='ja'?'Hiroaki Tajima のアプリ':'Apps by Hiroaki Tajima'};

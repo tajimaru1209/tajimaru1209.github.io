@@ -85,16 +85,19 @@ new = ''.join(row(a, v) for a, v in sorted(new.values(), key=lambda x: (A[x[0][0
 pool = [[a[0] for a in common.top(c['apps'], A, 'all', 99)] for c in cats]
 wall = [p[k] for k in range(12) for p in pool if k < len(p)][:70]
 wall = ''.join(f'<img src="img/{i}.jpg" alt="" width="96" height="96">' for i in wall)
-links = ''.join(f'<a href="{h(l.split()[1])}">{h(l.split()[0].replace("_", " "))}</a>' for l in (H/'links.txt').read_text().splitlines() if l.strip() and l[0] != '#')
+LK = [l.split() for l in (H/'links.txt').read_text().splitlines() if l.strip() and l[0] != '#']
+def links(foot):   # メールは、上では「メール」、下ではアドレスそのものを見せる
+    def lab(n, u): return (h(u[7:]) if foot else t('メール', 'Email')) if u.startswith('mailto:') else h(n.replace('_', ' '))
+    return ''.join(f'<a href="{h(u)}">{lab(n, u)}</a>' for n, u in LK)
 def desc(a): return DESC.get(a[0], {}).get('desc') or (a[2] if 'en' in A[a[0]]['m'] else a[1])
 full = lambda i: A[i]['en' if 'en' in A[i]['m'] else 'ja']
 def item(a):
     i = a[0]; r = dict(zip(['@type','name','operatingSystem','applicationCategory','installUrl','description'], ['MobileApplication', full(i), 'iOS', A[i]['genre'], link(i, A[i]), desc(a)]))
     return r | ({'url': site(i)} if site(i) else {})
-ld = json.dumps([{"@context":"https://schema.org","@type":"Person","name":"Hiroaki Tajima","url":ROOT,"jobTitle":"Independent iOS developer","sameAs":[l.split()[1] for l in (H/'links.txt').read_text().splitlines() if l.strip() and l[0] != '#']},
+ld = json.dumps([{"@context":"https://schema.org","@type":"Person","name":"Hiroaki Tajima","url":ROOT,"jobTitle":"Independent iOS developer","sameAs":[u for _, u in LK if u.startswith('http')]},
     {"@context":"https://schema.org","@type":"ItemList","name":"iPhone apps by Hiroaki Tajima","numberOfItems":N,"itemListElement":[{"@type":"ListItem","position":k+1,"item":item(a)} for k, a in enumerate(every)]}], ensure_ascii=False).replace('<','\\u003c')
 o = (H/'template.html').read_text()
-for k, v in dict(NAV=nav, SECS=secs, FIRST=first, WALL=wall, LD=ld, NEW=new, LINKS=links, HOT=hot, N=str(N)).items(): o = o.replace('{{'+k+'}}', v)
+for k, v in dict(NAV=nav, SECS=secs, FIRST=first, WALL=wall, LD=ld, NEW=new, LINKS=links(False), FOOT=links(True), HOT=hot, N=str(N)).items(): o = o.replace('{{'+k+'}}', v)
 I = H.parent/'index.html'; changed = not I.exists() or I.read_text() != o; I.write_text(o)
 # sitemap.xml：今ある行は残し、新作のサイトだけ足す。トップの日付はページが変わった日
 today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
