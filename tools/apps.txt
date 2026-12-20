@@ -1,0 +1,243 @@
+# work|仕事の道具|Work tools|#1a1a1a|現場を歩く人、店に立つ人、書類を作る人のための専用ツール。|Single-purpose tools for people on site, on the road and behind the counter.
+## 配る・点検する・数える|Routes, inspections and counts
+6820955409|どの道を配り終えたか、地図でひと目|See which streets your flyers have covered
+6835071974|立て看板の設置場所を記録して、全部回収|Track every yard sign and get them all back
+6846050258|ネズミ用ベイトステーションの点検地図|Map and log rodent bait stations
+6846590036|水道バルブの定期操作の記録|A valve exercising log for small water systems
+6844601319|交差点の交通量を数えるカウンター|Count traffic at an intersection
+6846442441|歩いて調べる駐車場の占有率|Parking occupancy studies on foot
+6848701108|除雪と融雪剤散布の作業記録|Log snow and ice work before a claim arrives
+6836324769|留守宅の見回り記録とレポート|Visit logs and reports for home watch
+6837613328|釣りガイドが客に渡す釣行記録|Trip logs for fishing guides and their clients
+## 工事・運転|Construction and driving
+6843240836|黒板入りの工事写真から台帳PDFまで|Site photos with a chalkboard, plus a PDF record
+6848076271|壁に隠れる前の仕事を写真で残す|Keep your electrical work before the drywall goes up
+6843573565|朝礼の内容と参加者のサインを残す|Run toolbox talks and keep the sign-in record
+6848046473|作業前に「昨日と違うこと」を確認|A pre-start check for what changed today
+6835446038|駐車場の線引きを設計して見積もる|Lay out and bid a parking lot from your truck
+6846336517|屋外作業ができる時間帯が分かる天気|Know when the weather lets you work outside
+6843628879|豪州トラック運転手の労働・休憩時間|Work and rest hours for Australian truck drivers
+6846337862|オランダの個人事業主向け、年間の労働時間の記録|Track the yearly hours test for Dutch freelancers, in Dutch
+6837954619|郵便局員のローテーション休日と給料日|Rotating days off and paydays for letter carriers
+## 店・教室・園|Shops, classrooms and nurseries
+6845561244|お店のショート動画を段取りどおりに撮影|Shoot short videos for your shop, step by step
+6843342321|理不尽な要求への対応を練習|Practise handling abusive customers, in Japanese
+6846396345|美容師の歩合と支払明細を照合|Check a hairdresser's commission statement
+6843588531|保育園のおたより作り|Write nursery school newsletters in Japanese
+6843602254|学習塾の講習案内と申込書づくり|Course flyers and sign-up forms for cram schools
+6847120301|代理の先生に渡す授業の引き継ぎ書|Sub plans for the morning you wake up sick
+## デスクワーク|Desk work
+6816673054|音を出さずに集中できるポモドーロ|A silent Pomodoro timer for shared spaces
+6791830433|シンプルで速いスキャナー|A simple, quick document scanner
+6843663961|上座・下座がすぐ分かる|Where to sit under Japanese business etiquette
+6846359412|英語の社内用語をふつうの言葉に|Turn office jargon into plain English
+6849017586|型から作る漫才の台本|Write a manzai comedy script from proven patterns
+# exam|資格・検定|Exam prep|#0b4f6c|国家資格から技能検定まで。通勤や休憩の3分で解ける一問一答。|Question drills for Japanese licences and trade certifications, in Japanese.
+## 海・空・無線|Sea, air and radio
+6837648058|海事代理士試験を一問一答で|Maritime procedure agent exam
+6842212089|ボート免許 1級・2級の学科|Boat licence, class 1 and 2
+6843238548|四級・五級海技士（航海）の要点カード|Deck officer written exam cards
+6842426999|一等・二等航空整備士などの学科|Aircraft maintenance written exams
+6843629113|二等無人航空機操縦士の学科|Drone pilot written exam
+6844010463|1総通・2総通・3総通の対策|General radio operator exams
+## 安全・現場の免許|Safety and site work
+6842404685|職場巡視の場面で学ぶ第一種・第二種|Health officer exam, taught through workplace rounds
+6841913488|労働安全コンサルタント試験|Occupational safety consultant exam
+6842486441|第一種・第二種の作業環境測定士|Working environment measurement exam
+6843493848|二級ボイラー技士の学科|Boiler engineer, class 2
+6843366399|高圧ガス製造保安責任者 乙種|High-pressure gas safety, class B
+6843357159|ガス溶接作業主任者の試験|Gas welding supervisor exam
+6843373618|エックス線作業主任者の試験|X-ray work supervisor exam
+6843244718|林業架線作業主任者の試験|Forestry cableway supervisor exam
+6843251445|揚貨装置運転士の学科|Cargo gear operator exam
+6843268081|砂利採取業務主任者の試験|Gravel extraction supervisor exam
+## 建築・設備・技術|Building and engineering
+6842026480|建築基準適合判定資格者検定|Building code examiner exam
+6841932443|都市再開発の試験対策|Urban redevelopment exam
+6840491388|競売不動産取扱主任者の試験|Auctioned property specialist exam
+6843495449|給水装置工事主任技術者の試験|Water supply works engineer exam
+6842727995|技術士第一次試験の計算問題だけを練習|Calculation drills for the professional engineer exam
+6843033448|UT・PT・MTの一次試験|Non-destructive testing: UT, PT and MT
+6842046246|計量関係法規と計量管理概論|Certified measurer exam
+6842197469|臭気判定士試験の5科目|Odour assessor exam, all five subjects
+## 医療・福祉|Medical and care
+6843567311|臨床工学技士の国家試験|Clinical engineer exam
+6843500167|視能訓練士の国家試験|Orthoptist exam
+6843501291|歯科技工士の国家試験|Dental technician exam
+6843567462|義肢装具士の国家試験|Prosthetist and orthotist exam
+## 接客・キャリア|Service and careers
+6843329029|キャリアコンサルタントの学科|Career consultant written exam
+6844006550|接客販売技能検定の学科|Customer service skills test
+6844027531|ホテル・マネジメント技能検定の学科|Hotel management skills test
+6844069443|菓子製造技能士の学科|Confectionery maker skills test
+# learn|学び|Learning|#1f7a4d|漢字、英語、地理、お金。覚え方から工夫した学習アプリ。|Kanji, languages, geography and money, each built around a better way to remember.
+## 国語・算数|Japanese and maths
+6846621488|2字の熟語を、組み立て方で理解する|Learn kanji compounds by how they are built
+6846616685|同じ読みの言葉を、意味と漢字で見分ける|Tell Japanese homophones apart by meaning
+6846624617|似た漢字を、部首の意味で区別する|Tell look-alike kanji apart by their radicals
+6846330089|主語・述語・修飾語だけを集中練習|Find the subject and predicate in Japanese sentences
+6843286794|名詞、動詞、形容詞の見分け方|Practise Japanese parts of speech
+6843271626|割合の「もとにする量」を狙い撃ち|Spot the base amount in percentage problems
+6829554748|英国Year 4の九九テスト対策|Rehearse England's Year 4 times tables check
+6845813273|英国Year 1のフォニックス確認テスト対策|A calm rehearsal for the Year 1 phonics check
+6839974923|返ってきたテストをヤギに食べさせる|Feed your returned tests to a goat
+## 大学受験|University entrance
+6847352513|6大学の入試に出た漢字|Kanji from six Tokyo universities' entrance exams
+6847856704|評論でつまずく重要語を一問一答で|Key terms for modern Japanese essays
+6848048119|前置詞・句動詞・会話表現|English idioms for the Waseda entrance exam
+6789041001|早稲田の入試問題から選んだ漢字|Kanji from past Waseda entrance exams
+## ことば|Languages
+6846628669|英文法を、丸暗記からイメージへ|English grammar through images, for Japanese speakers
+6843641694|「くすくす笑う」は英語で？オノマトペで使い分け|English word choice through Japanese sound words
+6831081560|iPadの置き時計に、見るたび1語|A desk clock that shows an English word at each glance
+6831161784|腕立て伏せが単語帳になる|Learn English words while doing push-ups
+6846123961|推しと話せる数秒のための韓国語|Korean for the few seconds you get with your idol
+6846286947|武将と名言で学ぶ中国語|Chinese through the heroes of the Three Kingdoms
+6837007319|日本で暮らす人のための、生活の日本語|The Japanese you need to read to live in Japan
+6846638847|日本の中古品の出品説明を読み解く|Read Japanese second-hand listings before you buy
+## 地理・歴史|Geography and history
+6815045378|アメリカ50州と州都を地図で覚える|All 50 US states and capitals on the map
+6815174628|アメリカ歴代大統領のクイズ|Quiz yourself on every US president
+6835052896|アメリカの国立公園63か所|Name all 63 US national parks
+6792275783|世界197カ国の国旗クイズ|Flags of 197 countries
+6798502341|47都道府県を完全マスター|Master Japan's 47 prefectures
+6832186633|まちの地図から地図記号を探す|Find Japanese map symbols on a town map
+6844595204|合戦と城の場所を地図で当てる|Pinpoint samurai battles and castles on the map
+## お金・社会人|Money and working life
+6829395859|複利や新NISAの基本をクイズで|Investing basics for Japan, as a quiz
+6837649078|介護・お金・相続を今のうちに|Prepare for your parents' care, money and inheritance
+6846606633|1日15分のビジネススキル|Business skills in 15 minutes a day
+6843246942|論理的に考える「型」を身につける|Learn the patterns of logical thinking
+6839197854|どこで計算が合わなくなったかが分かる|A finance calculator that shows where your answer went wrong
+6848101989|恋愛初心者の男性が会話を練習する|First-date conversation practice, in Japanese
+# play|ゲーム|Games|#c8102e|みんなで1台を回すパーティーゲームから、ひとりで挑む腕試しまで。|Pass-one-phone party games, solo challenges and a few scares.
+## みんなで遊ぶ|Party games
+6815071536|お題を知らない1人を見つけ出す|Find the one player who doesn't know the word
+6815124210|おでこにスマホを当てるジェスチャーゲーム|Phone on your forehead, friends shout the clues
+6815135061|爆発する前に言葉を当てさせる|Describe the word before the bomb goes off
+6815142835|究極の2択で盛り上がる|Would you rather, for any crowd
+6846132562|1台を回す、お絵かき伝言ゲーム|Drawing telephone on a single phone
+6846135395|友だちの考えをどこまで読めるか|How well do you read your friends' minds?
+6846138971|にわか専門家になりきるインタビュー|Bluff your way through an expert interview
+## ひとりで挑む|Solo challenges
+6843629163|地上300mの鉄骨をまっすぐ歩く|Walk a steel beam 300 metres up
+6834834539|すくわれる側の金魚になって逃げる|You're the goldfish. Dodge the scoop
+6840378139|鬼はあなた。ゾンビの動きを止める|Red light, green light, with zombies
+6834450088|数独とローグライクの合体|Sudoku as a roguelike heist
+6846250641|ノイズを彫って音を見つける|Carve noise until you find the sound
+6837841211|ラート競技の斜転に挑戦|Balance a giant gymnastics wheel
+6848129484|夕暮れの公園でゲートボール|Japanese gateball at dusk
+6848169374|ドット絵のレトロ野球|Pixel-art baseball with retro sound
+6816559911|ブラックジャックのカウンティング練習|Learn blackjack card counting, skill by skill
+6839569047|カジノポーカーの正しい判断を練習|Practise the right play in casino poker games
+## 物語・シミュレーション|Stories and simulations
+6837540756|日本のどこかに潜む逃亡者を追う|Track a fugitive hiding somewhere in Japan
+6837235470|本物の地価で、バブル期の土地ころがし|Flip land in bubble-era Japan at real prices
+6843337440|理不尽な相手を選択肢で逆転|Turn the tables on unreasonable people
+6837845738|2000年代のボロアパートで徹夜麻雀|All-night mahjong in a 2000s student flat
+6795378038|AIキャラクターと言い合う返信バトル|Debate AI characters, reply by reply
+6834605911|終わりのない廊下から抜け出す|Find your way out of endless empty halls
+6848183923|自分の部屋で起きる13分のホラー|Thirteen minutes of horror in your own room
+## クイズ|Quizzes
+6844280804|年代別に挑むプロ野球の記録|Japanese pro baseball records by era
+6844305865|配色とスタジアムの空撮でクラブを当てる|Name football clubs by colours and stadium views
+6844548914|正解すると技が決まるプロレスクイズ|A wrestling quiz where right answers land moves
+6844120986|G1の歴代優勝馬と血統|Japanese horse racing winners and bloodlines
+6788194649|全国のサウナを巡る本格クイズ|A quiz tour of Japan's saunas
+6788339879|東京・多摩地区のご当地クイズ|Local trivia for western Tokyo
+# photo|写真・動画|Photo and video|#6a3df0|撮る、整える、残す。1つの用途に絞ったカメラと編集ツール。|Cameras and editors that each do one thing well.
+## 変わったカメラ|Unusual cameras
+6816298698|90年代のフィルムカメラで撮る|A pocketful of 90s film cameras
+6835870229|撮った動画が白黒のニュース映画に|Turn your videos into Showa-era newsreels
+6846378619|笑い声に反応して撮る|A camera that listens for laughter
+6848383420|プリ機のように盛ってシール写真に|Japanese photo-sticker booth in your pocket
+6846700930|iPadをパーティーのフォトブースに|Turn an iPad into a party photo booth
+6832221508|好みの色合いを掛け合わせて育てる|Breed your own colour looks
+6831842928|写真に声を添えて残す|Keep a voice with every picture
+## 変身・加工|Transform
+6797221835|写真からゾンビの肖像に|Turn a photo into a zombie portrait
+6797412179|写真から戦国武将の肖像に|Turn a photo into a samurai portrait
+6792395829|写真をJPOPのジャケット風に|Make your photo a J-pop album cover
+## 整理・編集|Tidy and edit
+6816648211|写真の背景をきれいに切り抜く|Cut the background out cleanly
+6816316088|スワイプでカメラロールを片づける|Clear your camera roll one swipe at a time
+6829972627|1年の写真を振り返るまとめ|A yearly report on your camera roll
+6837656171|長い動画から、いちばんいい2秒を|Snip the best two seconds from a long video
+6837898200|写真に隠れたデータを見る|See the data hidden inside your photos
+6829434974|ぴったりのサイズで写真を印刷|Print photos at the exact size you need
+## 描く|Draw
+6818804647|ARで下絵を映して、紙に描く|Trace onto real paper with AR
+6831955447|紙の絵を一本の線のデータに|Turn a drawing into a single plotter line
+# life|暮らし・家族|Home and family|#d9480f|家のこと、家族のこと、ペットのこと。毎日の小さな困りごとに。|Small everyday problems at home, with family and with pets.
+## 家と持ち物|House and belongings
+6816984687|無理なく回せる家の掃除スケジュール|A calm cleaning schedule for your home
+6838143865|内見で床の傾き・音・日当たりを確認|Check floors, noise and light when viewing a flat
+6837191168|入居時と退去時の部屋を同じ構図で撮る|Match move-in and move-out photos of your rental
+6843638196|美術品を日焼けから守る置き場所|Plan around the sun that fades your art
+6848103638|預けた服や靴の受け取り忘れを防ぐ|Remember what's at the cleaner and the tailor
+6847863891|雨水タンクの水があと何日もつか|How many days of tank water are left
+6840362781|ビー玉が転がる水準器|A level with a rolling marble
+6816310141|余ったiPhoneをフリップ時計に|Give a spare iPhone a job as a flip clock
+## 家族・子ども|Family and children
+6846728053|家事の分担、ふたりの認識のズレを見る|See where you disagree on who does what
+6829822333|2台の端末でつくるベビーモニター|A baby monitor from two devices
+6831854204|赤ちゃんの「はじめて食べた」を記録|Log your baby's first foods
+6846367188|シッターさんに渡す1枚の案内|One clear page for the babysitter
+6848169622|私立校の出願日程を学校ごとに管理|Keep every private school deadline in order
+6835913320|通学路の危ない場所を地図で点検|Check the school route for danger spots, in Japan
+6846637072|がんばりをサンタがほめてくれる電話|A praise call from Santa, in Japanese
+## 贈る・祝う|Gifts and occasions
+6843357574|誕生日に、ちゃんと連絡できる|Birthday reminders that help you reach out
+6848091338|お礼状を出し忘れない台帳|Never miss a thank-you note
+6816394623|1台を回してシークレットサンタの抽選|Draw Secret Santa names on one phone
+6829337577|自分の手書き文字で手紙を書く|Turn typing into your own handwriting
+## ペット|Pets
+6829999163|花火や雷を怖がる犬の音慣れ|Help your dog get used to fireworks and thunder
+6832238490|愛犬の寝息と寝言を録る|Hear what your dog sounds like asleep
+6843620178|おしっこの場所が犬の縄張り地図に|Map your dog's territory, one walk at a time
+6816949633|猫が夢中になる狩りゲーム|Hunting games your cat will chase
+## お金・食|Money and food
+6839605537|贈与110万円の残り枠が見える|Track Japan's yearly gift tax allowance
+6846727994|出来事で株価が動く資産シミュレーター|Simulate savings through real-life market shocks
+6846445720|為替と金利を毎朝ウィジェットで|Yen and interest rates each morning
+6840271032|サブスク代が毎秒回るメーター|Watch your subscriptions tick up by the second
+6816664252|見やすくて速いチップ計算|A calm, fast tip calculator
+6848177017|牛肉の一頭買いの注文表づくり|Plan the cuts when you buy part of a cow
+# body|健康・スポーツ|Health and sport|#0a7ea4|続ける、測る、整える。体を動かす人の相棒。|Keep going, keep score and measure what you do.
+## 習慣と健康|Habits and health
+6790421755|三日坊主でも続く、ゆるい習慣アプリ|A forgiving habit tracker, in Japanese
+6791866826|習慣は3つまで、と決めたトラッカー|A habit tracker with a limit of three
+6791386253|禁煙した日数と節約額がすぐ見える|Smoke-free days and money saved, at a glance
+6789848355|歩いた分が食べ物に変わる歩数計|A step counter with a cheering idol
+6829116216|意味のない話を聞きながら眠る|Pointless stories to fall asleep to, in Japanese
+## スポーツ|Sports
+6796989820|iPhoneを振ってスイングを診断|Swing your iPhone like a bat and get a reading
+6846728694|写真判定で測るスプリントタイマー|A photo-finish sprint timer
+6839596105|ゴルフのフィニッシュの体幹チェック|Test your balance at the end of a golf swing
+6816461658|ピックルボールや卓球のスコアボード|A fast scoreboard for pickleball and more
+6849035384|蒸し暑さに合わせて走るペースを調整|Adjust your running pace for heat and humidity
+# explore|旅・地図|Travel and maps|#8a5a00|昔の風景、ロケ地、宝探し。地図を片手に出かけたくなる。|Old views, film locations and buried finds: reasons to go outside.
+## 風景を訪ねる|Places and views
+6837234141|昔の航空写真で、あの町の今昔を比べる|Compare Japan's towns with old aerial photos
+6837507511|富嶽三十六景を、今の景色に重ねる|Stand where Hokusai stood
+6840257172|ドラマ・映画・アニメのロケ地マップ|Filming locations across Japan
+6834759511|あなたの代わりに歩いてくれる旅人|A traveller who walks across Japan for you
+## 屋外の道具|Outdoor tools
+6848701623|金属探知で歩いた場所の記録|A field ledger for metal detecting
+6834963480|カメラを測量用のファインダーに|A field viewfinder for survey work
+6840309265|複雑な駐車標識の残り時間|Decode parking signs and start the clock
+# fun|音楽・エンタメ|Music and fun|#b0126b|音で遊ぶ、声で遊ぶ、少しだけ怖がる。役に立たないことも本気で。|Play with sound, get a little spooked, or adopt a rock.
+## 音楽と言葉|Music and words
+6816422243|描いたものが、そのまま音楽になる|Whatever you draw becomes music
+6848542157|1枚のディスクに曲を詰めて贈る|Fill a retro disc with songs for someone
+6848046925|散歩のルートが曲になる|Your walk comes home as a song
+6843493381|コードを選ぶだけで曲ができる|Pick chords and patterns, get a song
+6829107870|手持ちの曲がレトロなラジオ局に|Your own music on a vintage radio dial
+6832129177|韻とリズムで探す英語の押韻辞典|A rhyming dictionary that hears rhythm
+## 不思議と笑い|Spooky and silly
+6816551644|明かりを消して使うスピリットボックス|A spirit box for ghost-hunting nights
+6789458521|読むたびに灯りが消える怪談の図書館|A library of Japanese ghost stories that grows darker
+6842466530|声の偏差値と二つ名を診断|Rate your voice and earn a title
+6816440469|世話のいらない小さな石を飼う|Adopt a tiny rock. It needs nothing
+6846034078|スマホが組合を作ってストに入る|Your phone has joined a union
+6848129001|守り抜いた日数を讃えるカウントダウン|A proud countdown to becoming a wizard

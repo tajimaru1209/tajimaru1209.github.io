@@ -1,0 +1,42 @@
+name: Update and deploy
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 毎日 6:17（日本時間）
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the latest from the App Store
+        if: github.event_name != 'push'
+        run: python3 tools/fetch.py
+      - name: Build
+        run: python3 tools/build.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Collect public files
+        run: mkdir _site && rsync -a --exclude .git --exclude .github --exclude .gitignore --exclude tools --exclude README.md --exclude _site ./ _site/
+      - name: Stop if an important file is missing
+        run: python3 tools/check.py _site
+      - name: Save changes
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Update apps from the App Store'
+          git push
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4
