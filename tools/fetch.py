@@ -20,7 +20,8 @@ def get(u):
             time.sleep(5 * 2**n)
 def look(q, c):
     time.sleep(1)
-    r = json.loads(get(f'https://itunes.apple.com/lookup?{q}&country={c}&lang={"ja_jp" if c == "jp" else "en_us"}'))['results']
+    # 末尾の数字は、App Store側に残った古い結果を避けるため（同じURLだと数時間前の一覧が返ることがある）
+    r = json.loads(get(f'https://itunes.apple.com/lookup?{q}&country={c}&lang={"ja_jp" if c == "jp" else "en_us"}&t={time.time_ns()}'))['results']
     return {str(x['trackId']): x for x in r if x.get('wrapperType') == 'software' and str(x.get('artistId')) == DEV}
 
 D = {}
@@ -31,6 +32,9 @@ for c in STORES:
         for k in range(0, len(rest), 100): got |= look('id=' + ','.join(rest[k:k+100]), c)
     if not got: sys.exit(f'{c} の結果が0本のため中止（変更なし）')
     for i, x in got.items(): D.setdefault(i, {})[c] = x
+miss = [i for i in known if i not in D]   # 開発者の一覧に出るのが遅れているアプリは、IDで直接調べる
+for c in STORES if miss else []:
+    for i, x in look('id=' + ','.join(miss[:150]), c).items(): D.setdefault(i, {})[c] = x
 if len(D) < len(old) * .9: sys.exit(f'{len(old)}本から{len(D)}本に急減したため中止（変更なし）')
 
 size = lambda u, s: re.sub(r'/[^/]+$', f'/{s}bb.jpg', u)

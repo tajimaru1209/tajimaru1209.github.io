@@ -15,6 +15,7 @@
 6843573565|朝礼の内容と参加者のサインを残す|Run toolbox talks and keep the sign-in record
 6848046473|作業前に「昨日と違うこと」を確認|A pre-start check for what changed today
 6835446038|駐車場の線引きを設計して見積もる|Lay out and bid a parking lot from your truck
+6848164044|作業車のバンに、あとどれだけ積めるか|See how much payload your van has left
 6846336517|屋外作業ができる時間帯が分かる天気|Know when the weather lets you work outside
 6843628879|豪州トラック運転手の労働・休憩時間|Work and rest hours for Australian truck drivers
 6846337862|オランダの個人事業主向け、年間の労働時間の記録|Track the yearly hours test for Dutch freelancers, in Dutch
@@ -32,6 +33,7 @@
 6843663961|上座・下座がすぐ分かる|Where to sit under Japanese business etiquette
 6846359412|英語の社内用語をふつうの言葉に|Turn office jargon into plain English
 6849017586|型から作る漫才の台本|Write a manzai comedy script from proven patterns
+6849367620|印鑑を押す位置が、書類ごとに図で分かる|Where to stamp your seal on Japanese documents
 # exam|資格・検定|Exam prep|#0b4f6c|国家資格から技能検定まで。通勤や休憩の3分で解ける一問一答。|Question drills for Japanese licences and trade certifications, in Japanese.
 ## 海・空・無線|Sea, air and radio
 6837648058|海事代理士試験を一問一答で|Maritime procedure agent exam
@@ -51,6 +53,7 @@
 6843244718|林業架線作業主任者の試験|Forestry cableway supervisor exam
 6843251445|揚貨装置運転士の学科|Cargo gear operator exam
 6843268081|砂利採取業務主任者の試験|Gravel extraction supervisor exam
+6843640437|消防団の操法を、番員ごとに覚える|Volunteer fire brigade drills, role by role
 ## 建築・設備・技術|Building and engineering
 6842026480|建築基準適合判定資格者検定|Building code examiner exam
 6841932443|都市再開発の試験対策|Urban redevelopment exam
@@ -95,6 +98,7 @@
 6846286947|武将と名言で学ぶ中国語|Chinese through the heroes of the Three Kingdoms
 6837007319|日本で暮らす人のための、生活の日本語|The Japanese you need to read to live in Japan
 6846638847|日本の中古品の出品説明を読み解く|Read Japanese second-hand listings before you buy
+6848990603|英語の慣用句を、おかしな絵で覚える|English idioms as silly moving pictures
 ## 地理・歴史|Geography and history
 6815045378|アメリカ50州と州都を地図で覚える|All 50 US states and capitals on the map
 6815174628|アメリカ歴代大統領のクイズ|Quiz yourself on every US president
@@ -103,6 +107,11 @@
 6798502341|47都道府県を完全マスター|Master Japan's 47 prefectures
 6832186633|まちの地図から地図記号を探す|Find Japanese map symbols on a town map
 6844595204|合戦と城の場所を地図で当てる|Pinpoint samurai battles and castles on the map
+## お酒|Wine, sake and spirits
+6848874631|品種も産地も、解きながら覚えるワイン|Learn wine by answering, not memorising
+6848883995|お品書きとラベルが読めるようになる日本酒|Learn to read a sake menu and label
+6848915206|1回2分で身につくウイスキーの知識|Whiskey know-how in two-minute quizzes
+6848916677|原料も産地も分かる焼酎クイズ|Know your shochu by ingredient and region
 ## お金・社会人|Money and working life
 6829395859|複利や新NISAの基本をクイズで|Investing basics for Japan, as a quiz
 6837649078|介護・お金・相続を今のうちに|Prepare for your parents' care, money and inheritance
@@ -137,6 +146,7 @@
 6837845738|2000年代のボロアパートで徹夜麻雀|All-night mahjong in a 2000s student flat
 6795378038|AIキャラクターと言い合う返信バトル|Debate AI characters, reply by reply
 6834605911|終わりのない廊下から抜け出す|Find your way out of endless empty halls
+6849365321|終電で寝過ごした無人駅の、ホラー・ミステリー|A branching horror mystery at a deserted station, in Japanese
 6848183923|自分の部屋で起きる13分のホラー|Thirteen minutes of horror in your own room
 ## クイズ|Quizzes
 6844280804|年代別に挑むプロ野球の記録|Japanese pro baseball records by era
@@ -180,6 +190,7 @@
 6816310141|余ったiPhoneをフリップ時計に|Give a spare iPhone a job as a flip clock
 ## 家族・子ども|Family and children
 6846728053|家事の分担、ふたりの認識のズレを見る|See where you disagree on who does what
+6846269166|1週間の家事を、ドラフト会議で決める|Split the week's chores with a draft night
 6829822333|2台の端末でつくるベビーモニター|A baby monitor from two devices
 6831854204|赤ちゃんの「はじめて食べた」を記録|Log your baby's first foods
 6846367188|シッターさんに渡す1枚の案内|One clear page for the babysitter
@@ -203,6 +214,7 @@
 6840271032|サブスク代が毎秒回るメーター|Watch your subscriptions tick up by the second
 6816664252|見やすくて速いチップ計算|A calm, fast tip calculator
 6848177017|牛肉の一頭買いの注文表づくり|Plan the cuts when you buy part of a cow
+6849393408|和食と洋食の、並べ方と向き|How to set a Japanese or Western table, in Japanese
 # body|健康・スポーツ|Health and sport|#0a7ea4|続ける、測る、整える。体を動かす人の相棒。|Keep going, keep score and measure what you do.
 ## 習慣と健康|Habits and health
 6790421755|三日坊主でも続く、ゆるい習慣アプリ|A forgiving habit tracker, in Japanese
@@ -215,6 +227,7 @@
 6846728694|写真判定で測るスプリントタイマー|A photo-finish sprint timer
 6839596105|ゴルフのフィニッシュの体幹チェック|Test your balance at the end of a golf swing
 6816461658|ピックルボールや卓球のスコアボード|A fast scoreboard for pickleball and more
+6848371339|キャンドルピンとダックピンのスコア表|A score sheet for candlepin and duckpin bowling
 6849035384|蒸し暑さに合わせて走るペースを調整|Adjust your running pace for heat and humidity
 # explore|旅・地図|Travel and maps|#8a5a00|昔の風景、ロケ地、宝探し。地図を片手に出かけたくなる。|Old views, film locations and buried finds: reasons to go outside.
 ## 風景を訪ねる|Places and views
@@ -240,4 +253,6 @@
 6842466530|声の偏差値と二つ名を診断|Rate your voice and earn a title
 6816440469|世話のいらない小さな石を飼う|Adopt a tiny rock. It needs nothing
 6846034078|スマホが組合を作ってストに入る|Your phone has joined a union
+6849240232|日常の小さなことを、スポーツ中継のように実況|A sports booth that hypes your everyday wins
+6849242114|壁の向こうの、知らないおっさんの気配と暮らす|Live next to a stranger you only hear, in Japanese
 6848129001|守り抜いた日数を讃えるカウントダウン|A proud countdown to becoming a wizard

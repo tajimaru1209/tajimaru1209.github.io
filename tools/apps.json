@@ -3563,6 +3563,27 @@
    "6843638196.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/3c/e9/bc3ce912-3701-c914-7e7d-e4f10a92fe5a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6843640437": {
+  "ja": "操法ドリル - 消防団の操法を覚える",
+  "en": "操法ドリル - 消防団の操法を覚える",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/sohodrill-site/",
+  "dja": "消防団の操法を、番員ごとに覚えるためのアプリです",
+  "den": "消防団の操法を、番員ごとに覚えるためのアプリです",
+  "img": {
+   "6843640437.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/13/20/631320ce-315f-7531-33f7-31417241f0d8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6843641694": {
   "ja": "くすくす英単語 - オノマトペで使い分け",
   "en": "くすくす英単語 - オノマトペで使い分け",
@@ -4099,6 +4120,35 @@
   "den": "The sound is already in the stone.",
   "img": {
    "6846250641.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/21/a3/d521a3ec-185a-d49a-6301-4628883a9b65/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6846269166": {
+  "ja": "Chore Draft: Family Chores",
+  "en": "Chore Draft: Family Chores",
+  "pja": "¥300",
+  "pen": "$1.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6012,
+  "genre": "Lifestyle",
+  "site": "https://tajimaru1209.github.io/choredraft-site/",
+  "dja": "Who takes out the trash this week?",
+  "den": "Who takes out the trash this week?",
+  "img": {
+   "6846269166.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/c7/f9/1ac7f995-5c4f-2d06-1e5e-26f6b05fac9d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6846286947": {
@@ -4998,6 +5048,27 @@
    "6848129484.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/42/f3/2742f305-e5c5-22ea-95a1-a4ef2dc12fa6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6848164044": {
+  "ja": "Laden: Van Payload Check",
+  "en": "Laden: Van Payload Check",
+  "pja": "£1.99",
+  "pen": "£1.99",
+  "stores": [
+   "gb"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6007,
+  "genre": "Productivity",
+  "site": "https://tajimaru1209.github.io/laden-site/",
+  "dja": "Know what's in the back before you set off.",
+  "den": "Know what's in the back before you set off.",
+  "img": {
+   "6848164044.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/84/ae/e184aed8-7325-1e2c-998d-7e854d14e40d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6848169374": {
   "ja": "ピコピコやきゅう",
   "en": "ピコピコやきゅう",
@@ -5104,6 +5175,35 @@
   "den": "Thirteen minutes.",
   "img": {
    "6848183923.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/76/ea/cd76ea59-4ac2-8ce1-c1af-c2723a494d66/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6848371339": {
+  "ja": "Tenbox: Candlepin & Duckpin",
+  "en": "Tenbox: Candlepin & Duckpin",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6004,
+  "genre": "Sports",
+  "site": "https://tajimaru1209.github.io/tenbox-site/",
+  "dja": "Tenbox is a score sheet made for candlepin and duckpin bowling — the…",
+  "den": "Tenbox is a score sheet made for candlepin and duckpin bowling — the…",
+  "img": {
+   "6848371339.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/19/54/6c19547e-1629-517f-9d65-40199637324b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6848383420": {
@@ -5217,6 +5317,148 @@
    "6848701623-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/43/c1/4743c14b-e690-c178-eb51-72af5ae78dfa/1.jpg/600x1300bb.jpg"
   }
  },
+ "6848874631": {
+  "ja": "Vinlore ワインがクイズで身につく",
+  "en": "Vinlore: Learn Wine by Quiz",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/vinlore-site/",
+  "dja": "覚えてから解くのではなく、解きながら覚える",
+  "den": "Learn wine by answering, not by memorizing.",
+  "img": {
+   "6848874631.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/84/cc/cf84cc69-fa93-3d42-b6fc-cf856e6765f3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6848883995": {
+  "ja": "Kikizake クイズで学ぶ日本酒",
+  "en": "Kikizake: Learn Sake by Quiz",
+  "pja": "¥500",
+  "pen": "$2.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kikizake-site/",
+  "dja": "日本酒の知識を、クイズでサクッと身につける",
+  "den": "Learn sake the quick way: by answering questions.",
+  "img": {
+   "6848883995.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/6d/7c/c76d7c83-fb61-aee4-5e18-dfe585525830/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6848915206": {
+  "ja": "Angel's Share サクッと学ぶウイスキー",
+  "en": "Angel's Share: Learn Whiskey",
+  "pja": "¥500",
+  "pen": "$2.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/angelsshare-site/",
+  "dja": "ストレートバーボンの条件は？",
+  "den": "What makes a bourbon \"straight\"?",
+  "img": {
+   "6848915206.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/2a/19/032a19c4-f11f-fdf2-3b84-e539b9e07d38/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6848916677": {
+  "ja": "Kame 焼酎の知識クイズ",
+  "en": "Kame: Shochu Quiz & Study",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kame-site/",
+  "dja": "焼酎を、もっとおいしく",
+  "den": "Order shochu with confidence.",
+  "img": {
+   "6848916677.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/b7/0a/4fb70ad9-35dd-e0b9-91f9-1c2fe832c811/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6848990603": {
+  "ja": "Not Literally: Idiom Pictures",
+  "en": "Not Literally: Idiom Pictures",
+  "pja": "¥150",
+  "pen": "$1.99",
+  "stores": [
+   "jp",
+   "au"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/notliterally-site/",
+  "dja": "If it's raining cats and dogs, should you look up for kittens?",
+  "den": "If it's raining cats and dogs, should you look up for kittens?",
+  "img": {
+   "6848990603.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/b0/74/3ab0740c-f2f6-05c7-2ab4-7b71bf118c5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6849017586": {
   "ja": "ネタの型帳 漫才ネタの台本づくり",
   "en": "ネタの型帳 漫才ネタの台本づくり",
@@ -5257,6 +5499,128 @@
   "den": "You're not getting slower.",
   "img": {
    "6849035384.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/00/f7/3a00f754-348c-2b73-8371-e8e3fbda03a9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849240232": {
+  "ja": "Big Play Booth: Hype Your Day",
+  "en": "Big Play Booth: Hype Your Day",
+  "pja": "Free",
+  "pen": "Free",
+  "stores": [
+   "us"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6012,
+  "genre": "Lifestyle",
+  "site": "https://tajimaru1209.github.io/bigplaybooth-site/",
+  "dja": "Got out of bed?",
+  "den": "Got out of bed?",
+  "img": {
+   "6849240232.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/95/e4/3c95e4a3-2df5-4c29-cce3-ce29023104fb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849242114": {
+  "ja": "同居人 - 知らないおっさんと暮らす",
+  "en": "同居人 - 知らないおっさんと暮らす",
+  "pja": "¥300",
+  "pen": "$1.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-19",
+  "gid": 6016,
+  "genre": "Entertainment",
+  "site": "https://tajimaru1209.github.io/doukyonin-site/",
+  "dja": "今日から、この部屋に住む",
+  "den": "今日から、この部屋に住む",
+  "img": {
+   "6849242114.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/95/4a/c5954a76-e918-7c05-976d-5e389d108f3e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849365321": {
+  "ja": "霧原駅",
+  "en": "霧原駅",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-19",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/kirihara-site/",
+  "dja": "終電で寝過ごし、山奥の無人駅「霧原」で降ろされた",
+  "den": "終電で寝過ごし、山奥の無人駅「霧原」で降ろされた",
+  "img": {
+   "6849365321.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/46/9d/b3469d64-b7bd-e2ab-570b-412514aff1aa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
+   "6849365321-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/0e/9a/700e9a88-6a7b-6f4a-4a67-1fbe97a54588/kirihara_v2_1.jpg/600x1300bb.jpg"
+  }
+ },
+ "6849367620": {
+  "ja": "押印ナビ - 印鑑を押す位置がすぐわかる",
+  "en": "押印ナビ - 印鑑を押す位置がすぐわかる",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-19",
+  "gid": 6000,
+  "genre": "Business",
+  "site": "https://tajimaru1209.github.io/ouinnavi-site/",
+  "dja": "「この印鑑、どこに押せばいい？",
+  "den": "「この印鑑、どこに押せばいい？",
+  "img": {
+   "6849367620.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/85/dd/bc85dd94-aa8f-d424-1188-580d052d49f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849393408": {
+  "ja": "配膳ナビ - 和食・洋食の並べ方と向き",
+  "en": "配膳ナビ - 和食・洋食の並べ方と向き",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-19",
+  "gid": 6023,
+  "genre": "Food & Drink",
+  "site": "https://tajimaru1209.github.io/haizennavi-site/",
+  "dja": "ご飯と汁物、左右どっち？",
+  "den": "ご飯と汁物、左右どっち？",
+  "img": {
+   "6849393408.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/d3/dd/06d3dd16-91e1-cc33-65bc-06562787609b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
