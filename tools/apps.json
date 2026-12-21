@@ -25,7 +25,7 @@
   "dja": "SAUNA QUIZ JAPANは、全国のサウナを旅するように楽しめる本格サウナクイズです",
   "den": "SAUNA QUIZ JAPANは、全国のサウナを旅するように楽しめる本格サウナクイズです",
   "img": {
-   "6788194649.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/80/d2/8c80d27c-e97c-2d2f-861a-1a77e25fc275/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+   "6788194649.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/4e/21/9b4e2174-0000-8e2c-d28c-81e4298655ba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6788339879": {
@@ -379,7 +379,7 @@
   "dja": "iPhoneをバットのように振るだけで、あなたのスイングを診断！",
   "den": "iPhoneをバットのように振るだけで、あなたのスイングを診断！",
   "img": {
-   "6796989820.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/90/1d/3d901d1b-ea8e-d85f-d597-e5d5c937eb19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
+   "6796989820.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/95/b1/1b95b106-76ce-ac2f-071b-fe06d902be21/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
    "6796989820-s.jpg": "shots/6796989820.jpg"
   }
  },
@@ -3439,6 +3439,27 @@
    "6843602254.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/3c/1d/be3c1df4-6008-c5d7-b4c9-9a40edd4ef5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6843605638": {
+  "ja": "かかりのプリント - 子ども会・PTAのお知らせ",
+  "en": "かかりのプリント - 子ども会・PTAのお知らせ",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-20",
+  "gid": 6007,
+  "genre": "Productivity",
+  "site": "https://tajimaru1209.github.io/kakariprint-site/",
+  "dja": "役員になったら、まず困るのがプリントづくり",
+  "den": "役員になったら、まず困るのがプリントづくり",
+  "img": {
+   "6843605638.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/0c/13/7a0c139d-1625-2624-17b0-278de568fdef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6843620178": {
   "ja": "うちの子のなわばり",
   "en": "うちの子のなわばり",
@@ -5206,6 +5227,36 @@
    "6848371339.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/19/54/6c19547e-1629-517f-9d65-40199637324b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6848373987": {
+  "ja": "金庫破り 指先の勘",
+  "en": "Quiet Hands: Safecracking",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-20",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/quiethands-site/",
+  "dja": "指先の勘で開ける、金庫破りのゲーム",
+  "den": "Safecracking by feel.",
+  "img": {
+   "6848373987.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/71/ac/e171ac97-454d-40ab-81cf-04c259b5b0c0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6848383420": {
   "ja": "盛り盛りブース：シール写真",
   "en": "MoriMori Booth: Photo Stickers",
@@ -5377,6 +5428,36 @@
    "6848883995.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/6d/7c/c76d7c83-fb61-aee4-5e18-dfe585525830/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6848884535": {
+  "ja": "タップルーム クイズで身につくビール知識",
+  "en": "Taproom: Learn Beer by Quiz",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-19",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/taproom-site/",
+  "dja": "クイズに答えるだけで、ビールにくわしくなる",
+  "den": "Learn beer the quick way: by answering.",
+  "img": {
+   "6848884535.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/d5/2e/a6d52ef2-022f-a628-6e98-b6f1b428e64d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6848915206": {
   "ja": "Angel's Share サクッと学ぶウイスキー",
   "en": "Angel's Share: Learn Whiskey",
@@ -5464,6 +5545,31 @@
   "den": "If it's raining cats and dogs, should you look up for kittens?",
   "img": {
    "6848990603.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/b0/74/3ab0740c-f2f6-05c7-2ab4-7b71bf118c5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6848996915": {
+  "ja": "Pair or Pear: Homophones",
+  "en": "Pair or Pear: Homophones",
+  "pja": "$0.99",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "gb",
+   "au",
+   "ca",
+   "nz"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-20",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/pair-or-pear-site/",
+  "dja": "Their, there or they're?",
+  "den": "Their, there or they're?",
+  "img": {
+   "6848996915.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/2a/5a/222a5ad7-655a-8e65-81dc-0a335ae5bb2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6849017586": {
@@ -5607,6 +5713,48 @@
   "den": "ご飯と汁物、左右どっち？",
   "img": {
    "6849393408.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/d3/dd/06d3dd16-91e1-cc33-65bc-06562787609b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849428685": {
+  "ja": "どっちが偉い？ - 役職・階級の順番クイズ",
+  "en": "どっちが偉い？ - 役職・階級の順番クイズ",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-20",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/docchierai-site/",
+  "dja": "部長と次長、専務と常務",
+  "den": "部長と次長、専務と常務",
+  "img": {
+   "6849428685.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/32/2a/c5322a03-246b-65cc-88bd-6367cb7902b9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849442303": {
+  "ja": "ひとこと挨拶 - 乾杯・締め・朝礼のカンペ",
+  "en": "ひとこと挨拶 - 乾杯・締め・朝礼のカンペ",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-19",
+  "gid": 6000,
+  "genre": "Business",
+  "site": "https://tajimaru1209.github.io/hitokoto-aisatsu-site/",
+  "dja": "「乾杯の挨拶、お願いします」",
+  "den": "「乾杯の挨拶、お願いします」",
+  "img": {
+   "6849442303.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/43/9d/91439dbc-d742-619b-9b20-d6406fc2f1fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
