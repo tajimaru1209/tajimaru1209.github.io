@@ -2822,7 +2822,7 @@
   "dja": "その声、何ボ？",
   "den": "How hot is your voice?",
   "img": {
-   "6842466530.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/09/12/a10912e5-b397-4d9d-7bd4-27f633921c74/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+   "6842466530.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/4a/22/294a2258-2cf2-8ee6-72ec-4e6fddac698a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6842486441": {
@@ -5755,6 +5755,286 @@
   "den": "「乾杯の挨拶、お願いします」",
   "img": {
    "6849442303.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/43/9d/91439dbc-d742-619b-9b20-d6406fc2f1fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849476741": {
+  "ja": "面接評価シート - 面接官の質問集と採点・候補者の比較",
+  "en": "面接評価シート - 面接官の質問集と採点・候補者の比較",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6000,
+  "genre": "Business",
+  "site": "https://tajimaru1209.github.io/mensetsu-sheet-site/",
+  "dja": "「さっきの人、どうだったっけ」",
+  "den": "「さっきの人、どうだったっけ」",
+  "img": {
+   "6849476741.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/bd/b3/b3bdb38f-040a-4eff-92bd-3df065b9f2a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849517457": {
+  "ja": "出られる理屈",
+  "en": "Reason Your Way Out",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-20",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/rikutsu-site/en.html",
+  "dja": "目を覚ますと、白い部屋にいた",
+  "den": "You wake up in a white room.",
+  "img": {
+   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/49/df/fd49df96-cb9b-492d-148c-4c18740b28c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849697385": {
+  "ja": "前置詞の使い分け - 大学受験の英語・英熟語",
+  "en": "前置詞の使い分け - 大学受験の英語・英熟語",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/zenchishi-site/",
+  "dja": "似た前置詞の使い分けを、クイズでサクッと学べる大学受験生向けの英語アプリです",
+  "den": "似た前置詞の使い分けを、クイズでサクッと学べる大学受験生向けの英語アプリです",
+  "img": {
+   "6849697385.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/85/ea/0085eaa0-6e8d-1dff-6b85-c9ca17d944ea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849700276": {
+  "ja": "囚人の部屋",
+  "en": "囚人の部屋",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shujin-no-heya-site/",
+  "dja": "目を覚ますと、独房だった",
+  "den": "目を覚ますと、独房だった",
+  "img": {
+   "6849700276.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/d7/40/3ad740f0-bd25-c1e4-33b7-6278415b32e4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849717887": {
+  "ja": "Eat in Japan: Dining Practice",
+  "en": "Eat in Japan: Dining Practice",
+  "pja": "¥300",
+  "pen": "$1.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-21",
+  "gid": 6003,
+  "genre": "Travel",
+  "site": "https://tajimaru1209.github.io/eatinjapan-site/",
+  "dja": "The ticket machine is all in Japanese.",
+  "den": "The ticket machine is all in Japanese.",
+  "img": {
+   "6849717887.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/db/0e/74db0ef5-6edb-0249-0e4d-a99525a1e4d4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849722869": {
+  "ja": "九人目の席 - 南極基地の推理ノベル",
+  "en": "九人目の席 - 南極基地の推理ノベル",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/kyuninme-no-seki-site/",
+  "dja": "十月二十日、南極",
+  "den": "十月二十日、南極",
+  "img": {
+   "6849722869.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/cc/de/f3ccded1-58da-470e-026d-1e944c34b1ce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849737804": {
+  "ja": "関西弁トレーニング - クイズで学べる方言とアクセント",
+  "en": "関西弁トレーニング - クイズで学べる方言とアクセント",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kansaiben-site/",
+  "dja": "関西弁の意味、言いかえ、受け答え、アクセントを、クイズでサクッと学べるアプリです",
+  "den": "関西弁の意味、言いかえ、受け答え、アクセントを、クイズでサクッと学べるアプリです",
+  "img": {
+   "6849737804.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/12/26/1512264c-9a37-56f4-d416-95e9590cd747/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849760180": {
+  "ja": "Did I Just Offend Japan?",
+  "en": "Did I Just Offend Japan?",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-21",
+  "gid": 6003,
+  "genre": "Travel",
+  "site": "https://tajimaru1209.github.io/didioffend-site/",
+  "dja": "You did something.",
+  "den": "You did something.",
+  "img": {
+   "6849760180.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/89/c3/0a89c389-95ae-c273-24a7-e1bce6b00f9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849763901": {
+  "ja": "古文単語 姫君の文読み係",
+  "en": "古文単語 姫君の文読み係",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/himegimi-fumi-site/",
+  "dja": "「やがて参らむ",
+  "den": "「やがて参らむ",
+  "img": {
+   "6849763901.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/69/d4/db69d4f2-4558-b868-d93c-398a173b1bf9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849775912": {
+  "ja": "漢文 返り点トレーニング - レ点・一二点",
+  "en": "漢文 返り点トレーニング - レ点・一二点",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kaeriten-site/",
+  "dja": "漢文の返り点を、手を動かして身につける学習アプリです",
+  "den": "漢文の返り点を、手を動かして身につける学習アプリです",
+  "img": {
+   "6849775912.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/79/bf/7c79bfd8-789a-3d83-f371-b188a7b6fa11/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849784423": {
+  "ja": "敬語ナビ - 尊敬語と謙譲語が図でわかる",
+  "en": "敬語ナビ - 尊敬語と謙譲語が図でわかる",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-21",
+  "gid": 6000,
+  "genre": "Business",
+  "site": "https://tajimaru1209.github.io/keigonavi-site/",
+  "dja": "「部長が来る」を、取引先にどう伝えますか？",
+  "den": "「部長が来る」を、取引先にどう伝えますか？",
+  "img": {
+   "6849784423.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/89/81/bf898173-bbfd-cd4f-5d61-1fe58c6b1b14/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
