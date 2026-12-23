@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hiroaki Tajima — iPhoneアプリ / iPhone apps</title>
 <meta name="description" content="世界中のちょっと困った、を解決する。Hiroaki Tajima のiPhoneアプリ{{N}}本を、目的別に紹介します。{{N}} iPhone apps, sorted by what you want to do.">
-<script>{const s=(()=>{try{return localStorage.lang}catch{}})(),q=new URLSearchParams(location.search);const l=[q.get('lang'),s].find(x=>x=='ja'||x=='en')||((navigator.language||'ja').startsWith('ja')?'ja':'en');document.documentElement.dataset.l=document.documentElement.lang=l;const m=q.get('for');if(m=='jp'||m=='en')document.documentElement.dataset.m=m}</script>
+<script>{const s=(()=>{try{return localStorage.lang}catch{}})(),q=new URLSearchParams(location.search);const l=[q.get('lang'),s].find(x=>x=='ja'||x=='en')||((navigator.language||'ja').startsWith('ja')?'ja':'en');document.documentElement.dataset.l=document.documentElement.lang=l;const m=q.get('for');if(m=='jp'||m=='en')document.documentElement.dataset.m=m;history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);}</script>
 <link rel="canonical" href="https://tajimaru1209.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
@@ -13,7 +13,7 @@
 <style>
 :root{color-scheme:light;--ink:#111;--mute:#5c5c5c;--g:max(5vw,20px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:103px}
+section:focus{outline:0}html{scroll-behavior:smooth;scroll-padding-top:103px}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Instrument Sans","Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}ul{list-style:none;margin:0;padding:0}a{color:inherit;text-decoration:none}i,em{font-style:normal}h1,h2,h3,p{margin:0}
 [data-l=ja] [lang=en],[data-l=en] [lang=ja]{display:none!important}
@@ -101,7 +101,9 @@ for(const d of $('details')){let k=0;for(const li of d.querySelectorAll('li')){c
 for(const s of $('section'))s.hidden=!s.querySelector('details:not([hidden])');document.getElementById('none').hidden=n>0;if(on&&top)document.querySelector('.bar').scrollIntoView()};
 const market=m=>{R.dataset.m=m;for(const x of ['all','jp','en'])document.getElementById('m-'+x).setAttribute('aria-pressed',x==m);find()};
 for(const x of ['all','jp','en'])document.getElementById('m-'+x).onclick=()=>market(x);market(R.dataset.m);
-q.oninput=()=>find(true);for(const a of $('nav a'))a.addEventListener('click',()=>{if(q.value){q.value='';find()}});
+q.oninput=()=>find(true);for(const a of $('nav a'))a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();if(q.value){q.value='';find()}const s=document.querySelector(a.hash);s.tabIndex=-1;s.focus({preventScroll:true});s.scrollIntoView()});
+// 開いたとき・再読み込みは先頭から。「戻る」のときだけ元の位置に戻す
+try{if(performance.getEntriesByType('navigation')[0]?.type=='back_forward')scrollTo({top:+sessionStorage.y||0,behavior:'instant'});addEventListener('pagehide',()=>{sessionStorage.y=scrollY})}catch{}
 }</script>
 </body>
 </html>
