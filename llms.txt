@@ -187,6 +187,7 @@
 - [塾だより - 講習案内・申込書づくり](https://tajimaru1209.github.io/jukudayori-site/): 学習塾の講習案内と申込書づくり (Productivity, 無料, App Store: https://apps.apple.com/jp/app/id6843602254)
 - [夕暮れゲートボール](https://tajimaru1209.github.io/gateball-site/): 夕暮れの公園でゲートボール (Games, ¥50, App Store: https://apps.apple.com/app/id6848129484)
 - [多摩クイズ](https://tajimaru1209.github.io/tama-quiz-privacy/): 立川・八王子・町田など東京都多摩地区の地理・歴史・文化・グルメを80問から出題。全10問のコース制で気軽に遊べます。 (Games, 無料, App Store: https://apps.apple.com/app/id6788339879)
+- [子連れオーストラリア旅行の英会話 - メルボルン対応](https://tajimaru1209.github.io/kozure-aussie-site/): 子どもを連れて、オーストラリアへ (Education, ¥200, App Store: https://apps.apple.com/jp/app/id6849595722)
 - [小型船舶免許 1級2級 一問一答](https://tajimaru1209.github.io/kobune-site/): 小型船舶操縦士（ボート免許）の学科試験を、一問一答と図で練習するアプリです。灯火と避け方を図で判断できます。 (Education, 無料, App Store: https://apps.apple.com/jp/app/id6842212089)
 - [席次ナビ - 上座・下座がすぐわかる](https://tajimaru1209.github.io/sekijinavi-site/): 応接室・会議室・タクシー・新幹線・和室などの上座と下座を見取り図で確かめられるアプリ。クイズつきです。 (Business, ¥100, App Store: https://apps.apple.com/jp/app/id6843663961)
 - [建築基準適合判定資格者 一問一答トレーニング](https://tajimaru1209.github.io/kenkendrill-site/): 建築基準適合判定資格者検定（考査A）の建築基準法・施行令と関係規定293問を、根拠条文つきの○×で回せる一問一答アプリです。 (Education, 無料, App Store: https://apps.apple.com/jp/app/id6842026480)
@@ -243,4 +244,5 @@
 - [音無島の殺人](https://tajimaru1209.github.io/otonashijima-site/): 霧で、船は来ない (Games, ¥100, App Store: https://apps.apple.com/app/id6849694165)
 - [高圧ガス乙種 一問一答トレーニング](https://tajimaru1209.github.io/koatsudrill-site/): 高圧ガス製造保安責任者 乙種 (Education, 無料, App Store: https://apps.apple.com/jp/app/id6843366399)
 - [魔法使いまで、あと何日](https://tajimaru1209.github.io/mahoutsukai-site/): 守り抜いた日数を讃えるカウントダウン (Entertainment, ¥100, App Store: https://apps.apple.com/app/id6848129001)
+- [黒字ライン - 損益分岐点の電卓](https://tajimaru1209.github.io/kuroji-line-site/): この値段で、あといくつ売れば黒字になるのか (Business, ¥100, App Store: https://apps.apple.com/jp/app/id6849470726)
 - [黒板台帳 - 工事写真と台帳PDF](https://tajimaru1209.github.io/kokuban-site/): 黒板入りの工事写真から台帳PDFまで (Business, ¥300, App Store: https://apps.apple.com/app/id6843240836)

@@ -1123,12 +1123,12 @@
   "gid": 6000,
   "genre": "Business",
   "site": "https://tajimaru1209.github.io/handbill-site/",
-  "dja": "どの道を回ったか、ひと目でわかる",
-  "den": "Know which streets you've covered.",
+  "dja": "配り残した道が、その場でわかる",
+  "den": "See the streets you missed, while you're still in the neighborhood.",
   "img": {
-   "6820955409.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/fe/6f/f5fe6f99-c914-6641-8b87-ba2205f056e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
-   "6820955409-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/cc/2c/04cc2c63-c0d7-4183-97d3-da0ae2c5585d/ja_iphone_1.png/600x1300bb.jpg",
-   "6820955409-e.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/f4/84/98f484a5-86cd-400e-7b60-17bf5decc544/1.png/600x1300bb.jpg"
+   "6820955409.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/0c/06/110c0679-d315-566b-352b-73aa197ab403/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
+   "6820955409-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/86/52/6486520b-6da3-6b55-fb33-dafd22fbb0c6/iphone_medium_ja_1.png/600x1300bb.jpg",
+   "6820955409-e.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/a1/e1/77a1e17d-5a54-2c6f-2dfa-5b01dc871fc2/iphone_medium_en_1.png/600x1300bb.jpg"
   }
  },
  "6829107870": {
@@ -5865,6 +5865,27 @@
    "6849442303.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/43/9d/91439dbc-d742-619b-9b20-d6406fc2f1fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6849470726": {
+  "ja": "黒字ライン - 損益分岐点の電卓",
+  "en": "黒字ライン - 損益分岐点の電卓",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-23",
+  "gid": 6000,
+  "genre": "Business",
+  "site": "https://tajimaru1209.github.io/kuroji-line-site/",
+  "dja": "この値段で、あといくつ売れば黒字になるのか",
+  "den": "この値段で、あといくつ売れば黒字になるのか",
+  "img": {
+   "6849470726.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/25/fb/8025fb77-d709-4138-7d7c-08c2d3e0ac86/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6849476741": {
   "ja": "面接評価シート - 面接官の質問集と採点・候補者の比較",
   "en": "面接評価シート - 面接官の質問集と採点・候補者の比較",
@@ -5913,7 +5934,28 @@
   "dja": "目を覚ますと、白い部屋にいた",
   "den": "You wake up in a white room.",
   "img": {
-   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/49/df/fd49df96-cb9b-492d-148c-4c18740b28c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/4a/57/814a576f-cd37-fe57-d7ee-de77db73b1ef/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6849595722": {
+  "ja": "子連れオーストラリア旅行の英会話 - メルボルン対応",
+  "en": "子連れオーストラリア旅行の英会話 - メルボルン対応",
+  "pja": "¥200",
+  "pen": "¥200",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-23",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kozure-aussie-site/",
+  "dja": "子どもを連れて、オーストラリアへ",
+  "den": "子どもを連れて、オーストラリアへ",
+  "img": {
+   "6849595722.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/f1/d3/8ff1d34e-3afa-a29e-9693-2b2f0ef1e00e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6849694165": {
