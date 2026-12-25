@@ -6244,5 +6244,76 @@
   "img": {
    "6849784423.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/89/81/bf898173-bbfd-cd4f-5d61-1fe58c6b1b14/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
+ },
+ "6851102870": {
+  "ja": "舞台機構調整 一問一答 音響の技能検定",
+  "en": "舞台機構調整 一問一答 音響の技能検定",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-24",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/onkyodrill-site/",
+  "dja": "舞台機構調整（音響機構調整作業）の技能検定に向けて、学科の一問一答と、音の聞き分けを1台で練習できるアプリです",
+  "den": "舞台機構調整（音響機構調整作業）の技能検定に向けて、学科の一問一答と、音の聞き分けを1台で練習できるアプリです",
+  "img": {
+   "6851102870.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/2f/cd/6b2fcdf0-5464-e0ee-3848-ad9bef4adb4b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851107365": {
+  "ja": "出口は六人が知っている - 密室脱出の推理ノベル",
+  "en": "出口は六人が知っている - 密室脱出の推理ノベル",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-24",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/deguchi-rokunin-site/",
+  "dja": "目を覚ますと、窓も家具もない、白い部屋だった",
+  "den": "目を覚ますと、窓も家具もない、白い部屋だった",
+  "img": {
+   "6851107365.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/bc/1c/3fbc1c41-3b52-f854-fff3-e5f1560d946d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851160856": {
+  "ja": "車掌さんごっこ - 声で車内放送",
+  "en": "車掌さんごっこ - 声で車内放送",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-24",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shashogokko-site/",
+  "dja": "「つぎは、はなぞの、はなぞのです」",
+  "den": "「つぎは、はなぞの、はなぞのです」",
+  "img": {
+   "6851160856.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/cd/a4/3acda4ed-c97b-0744-f712-27274b9eb1a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
  }
 }
