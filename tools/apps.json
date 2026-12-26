@@ -675,8 +675,9 @@
   "dja": "Snap it like it's 1996.",
   "den": "Snap it like it's 1996.",
   "img": {
-   "6816298698.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/77/23/8077239a-3678-f64d-f3bd-7b0dcc547c0f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
-   "6816298698-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/64/e3/cf64e325-4d29-8c80-39ed-47dc7ac9af67/1.png/600x1300bb.jpg"
+   "6816298698.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/42/d1/5f42d139-2faa-eb8e-d667-2ced3bcc9508/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
+   "6816298698-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4a/dc/894adc07-c4ae-1107-e657-b42798898d43/1.jpg/600x1300bb.jpg",
+   "6816298698-e.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/af/51/55af51d1-7ed2-b542-b72a-21e6440b019b/1.jpg/600x1300bb.jpg"
   }
  },
  "6816310141": {
@@ -5910,8 +5911,8 @@
  "6849517457": {
   "ja": "出られる理屈",
   "en": "Reason Your Way Out",
-  "pja": "無料",
-  "pen": "Free",
+  "pja": "¥100",
+  "pen": "$0.99",
   "stores": [
    "us",
    "jp",
@@ -5934,7 +5935,7 @@
   "dja": "目を覚ますと、白い部屋にいた",
   "den": "You wake up in a white room.",
   "img": {
-   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/4a/57/814a576f-cd37-fe57-d7ee-de77db73b1ef/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/dd/20/75dd2001-2186-66c2-a280-5397f975c826/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6849595722": {
@@ -6314,6 +6315,64 @@
   "den": "「つぎは、はなぞの、はなぞのです」",
   "img": {
    "6851160856.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/cd/a4/3acda4ed-c97b-0744-f712-27274b9eb1a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851718215": {
+  "ja": "Bird by Ear: Song Trainer",
+  "en": "Bird by Ear: Song Trainer",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-25",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/birdbyear-site/",
+  "dja": "You hear them every morning.",
+  "den": "You hear them every morning.",
+  "img": {
+   "6851718215.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/07/bd/2407bdb3-2d4f-e58a-328f-d74b736fef9f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851750984": {
+  "ja": "Night Sounds: Animal ID",
+  "en": "Night Sounds: Animal ID",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-25",
+  "gid": 6006,
+  "genre": "Reference",
+  "site": "https://tajimaru1209.github.io/nightsounds-site/",
+  "dja": "Something is out there.",
+  "den": "Something is out there.",
+  "img": {
+   "6851750984.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/ce/85/f1ce8526-98a5-90e5-ff35-935b76285071/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
