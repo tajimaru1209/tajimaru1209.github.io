@@ -96,7 +96,7 @@ for l in (H/'movies.txt').read_text().splitlines():
     clips = ''.join(clip(i, x, f' lang="{x}"' if len(ls) > 1 else '') for x in ls)
     rw, rh = common.jpg_size(MV/f'{i}-{ls[0]}.jpg')
     mov += f'<li data-v="{" ".join(v)}" style="--r:{rw/rh:.4f}">{clips}<a href="{link(i,r)}"><img src="img/{i}.jpg" alt="" width="48" height="48" loading="lazy"><span><b>{name(r)}</b><i>{t(ja,en)}</i></span></a>{f"<small>{h(src[0])}</small>" if src else ""}</li>'
-if mov: mov = f'<div class="stage movies" data-v="{" ".join(v for v in VIEWS if v in mviews)}"><header><h2>Movies</h2><p>{t("30秒足らずで、どんなアプリか分かります。押すと音が出ます。", "See what each app is like in under 30 seconds. Plays with sound.")}</p></header><ul>{mov}</ul></div>'
+if mov: mov = f'<div class="stage movies" data-v="{" ".join(v for v in VIEWS if v in mviews)}"><header><h2>Movies</h2></header><ul>{mov}</ul></div>'
 # 冒頭のアイコンの壁：各カテゴリから順番に取る
 pool = [[a[0] for a in common.top(c['apps'], A, 'all', 99)] for c in cats]
 wall = [p[k] for k in range(12) for p in pool if k < len(p)][:70]
