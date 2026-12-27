@@ -81,6 +81,22 @@ new = {}
 for v in VIEWS:
     for a in sorted((a for a in every if v in common.views(A[a[0]])), key=lambda a: (A[a[0]]['date'], a[0]), reverse=True)[:6]: new.setdefault(a[0], (a, []))[1].append(v)
 new = ''.join(row(a, v) for a, v in sorted(new.values(), key=lambda x: (A[x[0][0]]['date'], x[0][0]), reverse=True))
+# 動画コーナー：movies.txt の順。動画は押されるまで読み込まない
+MV = H.parent/'movies'; mov = ''; mviews = set()
+def clip(i, l, tag):
+    n = short(A[i]['ja' if l == 'ja' else 'en']); f = f'movies/{i}-{l}'
+    w, ht = common.jpg_size(MV/f'{i}-{l}.jpg')
+    return f'<div class="clip"{tag} style="aspect-ratio:{w}/{ht}"><video src="{f}.mp4" poster="{f}.jpg" width="{w}" height="{ht}" preload="none" playsinline tabindex="-1" aria-label="{h(n)}"></video><button class="play" type="button" aria-label="{h(n)} {"を再生" if l == "ja" else "– play video"}"></button></div>'
+for l in (H/'movies.txt').read_text().splitlines():
+    if not l.strip() or l[0] == '#': continue
+    i, ja, en, *src = l.split('|')
+    if i not in A: continue   # 配信終了
+    ls = [x for x in ('ja', 'en') if (MV/f'{i}-{x}.mp4').exists()]; r = A[i]
+    v = ['all'] * ('ja' in ls) + [m for m, x in (('jp', 'ja'), ('en', 'en')) if m in r['m'] and x in ls]; mviews |= set(v)
+    clips = ''.join(clip(i, x, f' lang="{x}"' if len(ls) > 1 else '') for x in ls)
+    rw, rh = common.jpg_size(MV/f'{i}-{ls[0]}.jpg')
+    mov += f'<li data-v="{" ".join(v)}" style="--r:{rw/rh:.4f}">{clips}<a href="{link(i,r)}"><img src="img/{i}.jpg" alt="" width="48" height="48" loading="lazy"><span><b>{name(r)}</b><i>{t(ja,en)}</i></span></a>{f"<small>{h(src[0])}</small>" if src else ""}</li>'
+if mov: mov = f'<div class="stage movies" data-v="{" ".join(v for v in VIEWS if v in mviews)}"><header><h2>Movies</h2><p>{t("30秒足らずで、どんなアプリか分かります。押すと音が出ます。", "See what each app is like in under 30 seconds. Plays with sound.")}</p></header><ul>{mov}</ul></div>'
 # 冒頭のアイコンの壁：各カテゴリから順番に取る
 pool = [[a[0] for a in common.top(c['apps'], A, 'all', 99)] for c in cats]
 wall = [p[k] for k in range(12) for p in pool if k < len(p)][:70]
@@ -97,7 +113,7 @@ def item(a):
 ld = json.dumps([{"@context":"https://schema.org","@type":"Person","name":"Hiroaki Tajima","url":ROOT,"jobTitle":"Independent iOS developer","sameAs":[u for _, u in LK if u.startswith('http')]},
     {"@context":"https://schema.org","@type":"ItemList","name":"iPhone apps by Hiroaki Tajima","numberOfItems":N,"itemListElement":[{"@type":"ListItem","position":k+1,"item":item(a)} for k, a in enumerate(every)]}], ensure_ascii=False).replace('<','\\u003c')
 o = (H/'template.html').read_text()
-for k, v in dict(NAV=nav, SECS=secs, FIRST=first, WALL=wall, LD=ld, NEW=new, LINKS=links(False), FOOT=links(True), HOT=hot, N=str(N)).items(): o = o.replace('{{'+k+'}}', v)
+for k, v in dict(NAV=nav, SECS=secs, FIRST=first, WALL=wall, LD=ld, NEW=new, LINKS=links(False), FOOT=links(True), HOT=hot, MOVIES=mov, N=str(N)).items(): o = o.replace('{{'+k+'}}', v)
 I = H.parent/'index.html'; changed = not I.exists() or I.read_text() != o; I.write_text(o)
 # sitemap.xml：今ある行は残し、新作のサイトだけ足す。トップの日付はページが変わった日
 today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()

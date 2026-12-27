@@ -1,0 +1,8 @@
+# 動画コーナー（Movies）に出すアプリ。上から順に並ぶ。書き方：アプリ番号|日本語の一言|英語の一言|出典（要るときだけ）
+# 動画は movies/番号-ja.mp4（日本語版）と movies/番号-en.mp4（英語版）、表紙は同じ名前の .jpg。片方だけでもよい
+# 「日本向け」には日本語版があるもの、「海外向け」には英語版があるものだけが出る。「すべて」は日本語版があるもの
+6849517457|見えている扉は、ニセモノ|The door you can see is a fake
+6837234141|西新宿の80年を、空から早送り|80 years of Shinjuku from above|出典：国土地理院撮影の空中写真・全国最新写真（地理院タイル、一部 GRUS画像 © Axelspace）を加工して作成
+6843629163|地上300mの鉄骨を、歩く|Walk a steel beam 300 metres up
+6820955409|どの道を配り終えたか、地図でひと目|See which streets your flyers have covered
+6816673054|音を出さずに集中できるポモドーロ|A silent focus timer

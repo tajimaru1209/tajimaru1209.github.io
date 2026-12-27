@@ -17,6 +17,7 @@ if not bad:
     if n < 150 or o.count('data-q=') != n: bad.append(f'アプリの本数がおかしい（データ{n} / ページ{o.count("data-q=")}）')
     if '{{' in o: bad.append('ページに埋め残しがある')
     bad += [f'画像がない: {i}' for i in sorted(set(re.findall(r'src="(img/[^"]+)"', o))) if not (S/i).is_file()][:5]
+    bad += [f'動画か表紙がない: {i}' for i in sorted(set(re.findall(r'(?:src|poster)="(movies/[^"]+)"', o))) if not (S/i).is_file()][:5]
     if (S/'sitemap.xml').read_text().count('<loc>') < 189: bad.append('サイトマップの件数が減っている')
 if bad: sys.exit('公開を中止: ' + ' / '.join(bad))
 print('検査OK')

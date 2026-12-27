@@ -41,3 +41,7 @@ def pick(apps, A, n, fill=True, pin=()):
         for a in top(apps, A, v, n, fill, pin): d.setdefault(a[0], (a, []))[1].append(v)
     order = [a[0] for a in top(apps, A, 'all', 999, True, pin)]
     return [d[i] for i in order if i in d]
+def jpg_size(p):   # 画像の幅と高さ（表紙の縦横比に使う）
+    b = p.read_bytes(); k = 2
+    while not (0xC0 <= b[k+1] <= 0xCF and b[k+1] not in (0xC4, 0xC8, 0xCC)): k += 2 + int.from_bytes(b[k+2:k+4], 'big')
+    return int.from_bytes(b[k+7:k+9], 'big'), int.from_bytes(b[k+5:k+7], 'big')
