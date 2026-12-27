@@ -110,6 +110,7 @@
 6795378038|AIキャラクターと言い合う返信バトル|Debate AI characters, reply by reply
 6834605911|終わりのない廊下から抜け出す|Find your way out of endless empty halls
 6849365321|終電で寝過ごした無人駅の、ホラー・ミステリー|A branching horror mystery at a deserted station, in Japanese
+6849517457|物理の理屈だけで白い部屋を出る脱出ゲーム|Escape strange white rooms using real physics, not codes
 6848183923|自分の部屋で起きる13分のホラー|Thirteen minutes of horror in your own room
 ## クイズ|Quizzes
 6844280804|年代別に挑むプロ野球の記録|Japanese pro baseball records by era
