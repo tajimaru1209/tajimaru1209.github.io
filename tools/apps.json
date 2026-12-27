@@ -5939,8 +5939,8 @@
  "6849517457": {
   "ja": "出られる理屈",
   "en": "Reason Your Way Out",
-  "pja": "¥100",
-  "pen": "$0.99",
+  "pja": "無料",
+  "pen": "Free",
   "stores": [
    "us",
    "jp",
@@ -6571,6 +6571,64 @@
    "6852048626.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/47/7c/aa477cf8-a12b-1afa-7ece-84c0827f6d18/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/192x192bb.jpg"
   }
  },
+ "6852051312": {
+  "ja": "海の生き物クイズ - 写真で当てる図鑑",
+  "en": "海の生き物クイズ - 写真で当てる図鑑",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/umiquiz-site/",
+  "dja": "写真を見て、海の生き物の名前を当てるクイズです",
+  "den": "写真を見て、海の生き物の名前を当てるクイズです",
+  "img": {
+   "6852051312.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/33/86/7b338673-8c6e-5bdf-373e-f1453dc38a45/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852099793": {
+  "ja": "人狼、本番中。 - 出演者になる推理ノベル",
+  "en": "人狼、本番中。 - 出演者になる推理ノベル",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/honban-jinro-site/",
+  "dja": "電話が来たのは、今日の昼だった",
+  "den": "電話が来たのは、今日の昼だった",
+  "img": {
+   "6852099793.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/bc/31/dbbc31fd-d441-8d34-e823-a82cde4245ab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6852151246": {
   "ja": "新聞配達の順路おぼえ - 地図で練習",
   "en": "新聞配達の順路おぼえ - 地図で練習",
@@ -6590,6 +6648,27 @@
   "den": "担当の順路を、配りに出る前に家で覚える",
   "img": {
    "6852151246.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/f2/56/a0f2565a-cda3-09e6-9bb2-6ca006624339/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852168648": {
+  "ja": "イヤホンアラーム - 猫100匹が起こしにくる",
+  "en": "イヤホンアラーム - 猫100匹が起こしにくる",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6002,
+  "genre": "Utilities",
+  "site": "https://tajimaru1209.github.io/earphone-neko-site/",
+  "dja": "遠くで、1匹の猫が鳴きます",
+  "den": "遠くで、1匹の猫が鳴きます",
+  "img": {
+   "6852168648.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/11/7a/6b117a30-e0ee-8e87-169d-d77672300299/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }

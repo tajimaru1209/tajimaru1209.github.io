@@ -189,6 +189,7 @@
 6791386253|禁煙した日数と節約額がすぐ見える|Smoke-free days and money saved, at a glance
 6789848355|歩いた分が食べ物に変わる歩数計|A step counter with a cheering idol
 6829116216|意味のない話を聞きながら眠る|Pointless stories to fall asleep to, in Japanese
+6852168648|イヤホンの中だけで、猫が起こしてくれる仮眠アラーム|A nap alarm of real cats, heard only in your earphones
 ## スポーツ|Sports
 6796989820|iPhoneを振ってスイングを診断|Swing your iPhone like a bat and get a reading
 6846728694|写真判定で測るスプリントタイマー|A photo-finish sprint timer
