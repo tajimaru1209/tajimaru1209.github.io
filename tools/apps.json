@@ -474,8 +474,8 @@
   }
  },
  "6815045378": {
-  "ja": "US States & Capitals Map Quiz",
-  "en": "US States & Capitals Map Quiz",
+  "ja": "50 States & Capitals Map Quiz",
+  "en": "50 States & Capitals Map Quiz",
   "pja": "無料",
   "pen": "Free",
   "stores": [
@@ -499,7 +499,7 @@
   "dja": "Capital Quest makes learning the 50 United States and their capitals…",
   "den": "Capital Quest makes learning the 50 United States and their capitals…",
   "img": {
-   "6815045378.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/28/76/5d2876fc-b900-3700-bbd9-02a4b3207725/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
+   "6815045378.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a7/a6/0ba7a6c6-297d-1d8f-53e8-9325a50c1d2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
    "6815045378-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/af/e9/95afe914-cce4-9d84-7bf9-cccfad3a8903/1b.png/600x1300bb.jpg"
   }
  },
@@ -1538,7 +1538,7 @@
   "dja": "Iamb is a rhyming dictionary that also hears the rhythm of your writ…",
   "den": "Iamb is a rhyming dictionary that also hears the rhythm of your writ…",
   "img": {
-   "6832129177.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/04/2f/c0042f83-d679-4671-5d01-d863f701e5a0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
+   "6832129177.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/64/6e/0b646e76-30e1-4130-139a-038dd0251c74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
    "6832129177-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/81/37/a781373c-7fdd-01fa-cd85-94fda624ad43/iphone_1.png/600x1300bb.jpg"
   }
  },
@@ -1706,6 +1706,36 @@
   "den": "稚内まで往復、お願いできる？",
   "img": {
    "6834759511.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/9d/62/6b9d6293-cb82-ddcb-f71a-56a3dab9e5d7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6834776196": {
+  "ja": "Katana & Crown",
+  "en": "Katana & Crown",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-26",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/katanacrown-site/",
+  "dja": "あなたのチェス軍が、まだ見ぬ敵と出会う",
+  "den": "Your chess army has never faced an enemy like this.",
+  "img": {
+   "6834776196.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/45/19/cf451922-8ba9-f2fb-472d-e68b7c6ba38e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6834834539": {
@@ -2011,7 +2041,7 @@
   "dja": "実家、祖父母の家、通った学校",
   "den": "実家、祖父母の家、通った学校",
   "img": {
-   "6837234141.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/28/4c/f1284c3f-780f-4626-052d-6b86d91a8d9e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
+   "6837234141.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/24/31/c324314e-ea57-3a54-547a-594e5cfb295a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
    "6837234141-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/45/a2/b745a273-8b31-978e-b783-c189a438ded1/1_walk.png/600x1300bb.jpg"
   }
  },
@@ -3252,8 +3282,8 @@
   }
  },
  "6843493848": {
-  "ja": "二級ボイラー技士 一問一答",
-  "en": "二級ボイラー技士 一問一答",
+  "ja": "2級ボイラー技士 一問一答 - 二級の学科試験対策",
+  "en": "2級ボイラー技士 一問一答 - 二級の学科試験対策",
   "pja": "無料",
   "pen": "無料",
   "stores": [
@@ -3269,7 +3299,7 @@
   "dja": "分厚いテキストや過去問のPDFを持ち歩かずに、通勤や休憩の3分で、二級ボイラー技士免許試験の「数字」と「引っかけ」を回す、一問一答のトレ…",
   "den": "分厚いテキストや過去問のPDFを持ち歩かずに、通勤や休憩の3分で、二級ボイラー技士免許試験の「数字」と「引っかけ」を回す、一問一答のトレ…",
   "img": {
-   "6843493848.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/91/21/349121b5-c950-51ed-a9ec-c997d3b255e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+   "6843493848.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/3c/00/023c00c5-909c-7af2-4682-83228185a9ac/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6843495449": {
@@ -6317,6 +6347,27 @@
    "6851160856.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/cd/a4/3acda4ed-c97b-0744-f712-27274b9eb1a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6851421895": {
+  "ja": "年賀状 写真で簡単作成 - 宛名印刷・寒中見舞い",
+  "en": "年賀状 写真で簡単作成 - 宛名印刷・寒中見舞い",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6008,
+  "genre": "Photo & Video",
+  "site": "https://tajimaru1209.github.io/nengajo-site/",
+  "dja": "写真を1枚選ぶと、その写真が入った年賀状がずらりと並びます",
+  "den": "写真を1枚選ぶと、その写真が入った年賀状がずらりと並びます",
+  "img": {
+   "6851421895.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/b4/d8/a4b4d87c-92e3-7c17-760a-8eaca0def7de/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6851718215": {
   "ja": "Bird by Ear: Song Trainer",
   "en": "Bird by Ear: Song Trainer",
@@ -6373,6 +6424,172 @@
   "den": "Something is out there.",
   "img": {
    "6851750984.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/ce/85/f1ce8526-98a5-90e5-ff35-935b76285071/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851891165": {
+  "ja": "ただいま - 実家に帰る短編ノベル",
+  "en": "ただいま - 実家に帰る短編ノベル",
+  "pja": "¥50",
+  "pen": "$0.29",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/tadaima-site/",
+  "dja": "「おかえり",
+  "den": "「おかえり",
+  "img": {
+   "6851891165.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/5b/89/5c5b893f-df69-01de-7df0-f91180ebc76e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851893036": {
+  "ja": "月見座の人狼 - 一人で遊ぶ推理ノベル",
+  "en": "月見座の人狼 - 一人で遊ぶ推理ノベル",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/tsukimiza-jinro-site/",
+  "dja": "座長が死んで、四十九日が過ぎた",
+  "den": "座長が死んで、四十九日が過ぎた",
+  "img": {
+   "6851893036.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/71/30/46713054-8328-bf72-cb5a-a931051fbb26/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851909931": {
+  "ja": "古文助動詞トレーニング",
+  "en": "古文助動詞トレーニング",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kobun-jodoushi-site/",
+  "dja": "古文の助動詞を、縦書きの文のまま練習する高校生向けの学習アプリです",
+  "den": "古文の助動詞を、縦書きの文のまま練習する高校生向けの学習アプリです",
+  "img": {
+   "6851909931.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/ab/29/76ab2949-a9ec-75f1-ddfa-b41871910c71/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852048537": {
+  "ja": "なぞなぞ台本 - 親子で読んで遊ぶ90問",
+  "en": "なぞなぞ台本 - 親子で読んで遊ぶ90問",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/nazonazo-daihon-site/",
+  "dja": "親が声に出して読み、お子さんに出すための、なぞなぞの台本です",
+  "den": "親が声に出して読み、お子さんに出すための、なぞなぞの台本です",
+  "img": {
+   "6852048537.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/15/1a/dd151a3f-d06d-cd6a-1680-537d5e5c84dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852048626": {
+  "ja": "危険生物図鑑 - 毒と牙の写真クイズ",
+  "en": "危険生物図鑑 - 毒と牙の写真クイズ",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kikenzukan-site/",
+  "dja": "毒、牙、とげ",
+  "den": "毒、牙、とげ",
+  "img": {
+   "6852048626.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/47/7c/aa477cf8-a12b-1afa-7ece-84c0827f6d18/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852151246": {
+  "ja": "新聞配達の順路おぼえ - 地図で練習",
+  "en": "新聞配達の順路おぼえ - 地図で練習",
+  "pja": "¥300",
+  "pen": "¥300",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-26",
+  "gid": 6007,
+  "genre": "Productivity",
+  "site": "https://tajimaru1209.github.io/junrooboe-site/",
+  "dja": "担当の順路を、配りに出る前に家で覚える",
+  "den": "担当の順路を、配りに出る前に家で覚える",
+  "img": {
+   "6852151246.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/f2/56/a0f2565a-cda3-09e6-9bb2-6ca006624339/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
