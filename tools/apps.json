@@ -5963,9 +5963,9 @@
   "dja": "目を覚ますと、白い部屋にいた",
   "den": "You wake up in a white room.",
   "img": {
-   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/dd/20/75dd2001-2186-66c2-a280-5397f975c826/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
-   "6849517457-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/cd/73/54cd737f-bdae-b6e7-fd51-889fbc9d1d7b/ja1.jpg/600x1300bb.jpg",
-   "6849517457-e.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/b9/4b/9cb94bbd-b842-72dc-be4c-016f6ca9b55d/en1.jpg/600x1300bb.jpg"
+   "6849517457.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/94/21/51942179-eb31-c625-5662-77ee446ea458/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
+   "6849517457-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/4d/30/994d3003-c520-fe08-b61b-822a7b90044b/ja1.jpg/600x1300bb.jpg",
+   "6849517457-e.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/c4/97/0fc497a2-845c-4c6f-9f7b-e1c7893306cf/en1.jpg/600x1300bb.jpg"
   }
  },
  "6849595722": {
@@ -6600,6 +6600,64 @@
    "6852051312.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/33/86/7b338673-8c6e-5bdf-373e-f1453dc38a45/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6852068633": {
+  "ja": "どうぶつクイズ - しゃしんとなきごえ",
+  "en": "どうぶつクイズ - しゃしんとなきごえ",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-27",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/animalquiz-site/",
+  "dja": "ヒョウかな、ジャガーかな、チーターかな",
+  "den": "ヒョウかな、ジャガーかな、チーターかな",
+  "img": {
+   "6852068633.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/6b/4a/bd6b4ab3-cf17-b2b2-5b5b-556c49c91bbf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852075446": {
+  "ja": "昆虫クイズ - 写真で当てる90種",
+  "en": "昆虫クイズ - 写真で当てる90種",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-27",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/insectquiz-site/",
+  "dja": "写真を見て、虫の名前を当てよう",
+  "den": "写真を見て、虫の名前を当てよう",
+  "img": {
+   "6852075446.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/57/e7/6f57e746-1577-9329-9927-d2db0f385cdc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6852099793": {
   "ja": "人狼、本番中。 - 出演者になる推理ノベル",
   "en": "人狼、本番中。 - 出演者になる推理ノベル",
@@ -6669,6 +6727,107 @@
   "den": "遠くで、1匹の猫が鳴きます",
   "img": {
    "6852168648.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/11/7a/6b117a30-e0ee-8e87-169d-d77672300299/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852251339": {
+  "ja": "バカ舌だれだ？ - 食べくらべパーティー",
+  "en": "Fancy or Not: Blind Taste Test",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-27",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/fancyornot-site/",
+  "dja": "違いのわかる舌か、バカ舌か",
+  "den": "Think you can taste the difference?",
+  "img": {
+   "6852251339.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/71/1a/e2711a6a-3ca9-0e56-ee5b-76a231ee61b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852272765": {
+  "ja": "王様ゲーム - 割り箸くじで命令",
+  "en": "王様ゲーム - 割り箸くじで命令",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-27",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/ousama-waribashi-site/",
+  "dja": "王様だーれだ",
+  "den": "王様だーれだ",
+  "img": {
+   "6852272765.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/7c/60/0e7c6051-af62-d798-7421-7474a8a60b60/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852274274": {
+  "ja": "福笑い - 写楽の浮世絵で遊ぶ",
+  "en": "福笑い - 写楽の浮世絵で遊ぶ",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-27",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/fukuwarai-site/",
+  "dja": "写楽の役者絵で、福笑い",
+  "den": "写楽の役者絵で、福笑い",
+  "img": {
+   "6852274274.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/2b/2c/cd2b2c65-93ee-8da8-e527-66c6f37bff50/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852336095": {
+  "ja": "Cold Feet: Pass the Ice",
+  "en": "Cold Feet: Pass the Ice",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-27",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/coldfeet-site/",
+  "dja": "Your phone is a sheet of ice.",
+  "den": "Your phone is a sheet of ice.",
+  "img": {
+   "6852336095.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/6d/1f/656d1f9d-bdf7-a0fe-f51f-72d2c504412b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
