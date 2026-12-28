@@ -1538,7 +1538,7 @@
   "dja": "Iamb is a rhyming dictionary that also hears the rhythm of your writ…",
   "den": "Iamb is a rhyming dictionary that also hears the rhythm of your writ…",
   "img": {
-   "6832129177.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/64/6e/0b646e76-30e1-4130-139a-038dd0251c74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
+   "6832129177.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/7d/f8/c57df82c-da3a-c21c-5c54-1f9574a26a0c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg",
    "6832129177-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/81/37/a781373c-7fdd-01fa-cd85-94fda624ad43/iphone_1.png/600x1300bb.jpg"
   }
  },
@@ -2343,7 +2343,7 @@
   "dja": "Know your next day off at a glance.",
   "den": "Know your next day off at a glance.",
   "img": {
-   "6837954619.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/dc/aa/6ddcaaa5-2772-853d-9d43-0e59ba71e4a8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+   "6837954619.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/4c/6a/414c6a31-9463-ff9e-a911-ef92d2dabf07/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6838143865": {
@@ -6347,6 +6347,35 @@
    "6851160856.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/cd/a4/3acda4ed-c97b-0744-f712-27274b9eb1a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6851395214": {
+  "ja": "Brag Sheet: HS Activity Log",
+  "en": "Brag Sheet: HS Activity Log",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-28",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/bragsheet-site/",
+  "dja": "By senior year, nobody remembers what they did in ninth grade.",
+  "den": "By senior year, nobody remembers what they did in ninth grade.",
+  "img": {
+   "6851395214.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/dd/7e/e5dd7eef-f9cf-9e71-2033-053406e541b2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6851421895": {
   "ja": "年賀状 写真で簡単作成 - 宛名印刷・寒中見舞い",
   "en": "年賀状 写真で簡単作成 - 宛名印刷・寒中見舞い",
@@ -6484,6 +6513,35 @@
    "6851893036.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/71/30/46713054-8328-bf72-cb5a-a931051fbb26/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6851893415": {
+  "ja": "居残り教室の人狼",
+  "en": "居残り教室の人狼",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/inokori-jinro-site/",
+  "dja": "取り壊しを明日にひかえた小学校に、同級生だった七人が集まった",
+  "den": "取り壊しを明日にひかえた小学校に、同級生だった七人が集まった",
+  "img": {
+   "6851893415.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/b4/a3/0ab4a306-8038-b123-5e43-7e9785f7843e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6851909931": {
   "ja": "古文助動詞トレーニング",
   "en": "古文助動詞トレーニング",
@@ -6511,6 +6569,35 @@
   "den": "古文の助動詞を、縦書きの文のまま練習する高校生向けの学習アプリです",
   "img": {
    "6851909931.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/ab/29/76ab2949-a9ec-75f1-ddfa-b41871910c71/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6851993732": {
+  "ja": "文学史トレーニング",
+  "en": "文学史トレーニング",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/bungakushi-site/",
+  "dja": "日本文学史の作品を、時代の順に本棚へならべながら覚える、大学受験向けの学習アプリです",
+  "den": "日本文学史の作品を、時代の順に本棚へならべながら覚える、大学受験向けの学習アプリです",
+  "img": {
+   "6851993732.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/68/88/21688845-5500-4c1b-b3a0-22c69fbe05c0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6852048537": {
@@ -6658,6 +6745,36 @@
    "6852075446.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/57/e7/6f57e746-1577-9329-9927-d2db0f385cdc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6852078172": {
+  "ja": "宇宙クイズ図鑑 - 写真で当てる天体",
+  "en": "Space Photo Quiz: Moons & More",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-28",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/spacequiz-site/en.html",
+  "dja": "この黄色い天体の名前、わかりますか？",
+  "den": "That yellow, blotchy world: do you know its name?",
+  "img": {
+   "6852078172.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/09/a5/b509a56b-d405-63d7-d19a-46b4608a1429/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6852099793": {
   "ja": "人狼、本番中。 - 出演者になる推理ノベル",
   "en": "人狼、本番中。 - 出演者になる推理ノベル",
@@ -6685,6 +6802,35 @@
   "den": "電話が来たのは、今日の昼だった",
   "img": {
    "6852099793.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/bc/31/dbbc31fd-d441-8d34-e823-a82cde4245ab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852117987": {
+  "ja": "花の名前クイズ - 写真で当てる135種",
+  "en": "花の名前クイズ - 写真で当てる135種",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/hanaquiz-site/",
+  "dja": "写真を見て、花の名前を当てよう",
+  "den": "写真を見て、花の名前を当てよう",
+  "img": {
+   "6852117987.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/3c/87/fc3c8721-6428-58b0-b01a-290b26b086a7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6852151246": {
@@ -6759,6 +6905,27 @@
    "6852251339.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/71/1a/e2711a6a-3ca9-0e56-ee5b-76a231ee61b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6852269338": {
+  "ja": "イヤホンアラーム - 犬100匹が走ってくる",
+  "en": "イヤホンアラーム - 犬100匹が走ってくる",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6002,
+  "genre": "Utilities",
+  "site": "https://tajimaru1209.github.io/earphone-dog-site/",
+  "dja": "遠くで、1匹の犬が遠吠えをします",
+  "den": "遠くで、1匹の犬が遠吠えをします",
+  "img": {
+   "6852269338.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/93/39/5e9339e0-1abc-e531-dd15-62aa6915859b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6852272765": {
   "ja": "王様ゲーム - 割り箸くじで命令",
   "en": "王様ゲーム - 割り箸くじで命令",
@@ -6828,6 +6995,253 @@
   "den": "Your phone is a sheet of ice.",
   "img": {
    "6852336095.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/6d/1f/656d1f9d-bdf7-a0fe-f51f-72d2c504412b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852336359": {
+  "ja": "犬種クイズ - 写真で当てる犬図鑑",
+  "en": "犬種クイズ - 写真で当てる犬図鑑",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/dogquiz-site/",
+  "dja": "散歩ですれ違ったあの犬、犬種の名前を言えますか？",
+  "den": "散歩ですれ違ったあの犬、犬種の名前を言えますか？",
+  "img": {
+   "6852336359.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/97/27/e99727c2-a248-c681-1a6f-dea1d2507242/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852345054": {
+  "ja": "Don't Bother the Camel",
+  "en": "Don't Bother the Camel",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/dontbothercamel-site/",
+  "dja": "Boop its nose.",
+  "den": "Boop its nose.",
+  "img": {
+   "6852345054.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/1f/64/9c1f6453-9af8-c005-7276-80fd9448158d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852379897": {
+  "ja": "Shh! 竜を起こすな",
+  "en": "Shh! Sleeping Dragon",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shhdragon-site/",
+  "dja": "机の上で、竜が眠っています",
+  "den": "There's a dragon asleep on your table.",
+  "img": {
+   "6852379897.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/98/71/b198716e-6239-0bbf-7ba6-7d23abea1f25/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852463193": {
+  "ja": "写真で一言 - 昔の写真で大喜利",
+  "en": "写真で一言 - 昔の写真で大喜利",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shashin-hitokoto-site/",
+  "dja": "この写真に、一言どうぞ",
+  "den": "この写真に、一言どうぞ",
+  "img": {
+   "6852463193.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/1e/e6/ad1ee6dc-f98a-e439-f882-b6a1eebd2865/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852594062": {
+  "ja": "古文主語トレーニング",
+  "en": "古文主語トレーニング",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kobun-shugo-site/",
+  "dja": "古文の「だれが？",
+  "den": "古文の「だれが？",
+  "img": {
+   "6852594062.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/0d/6a/ff0d6a3b-dd96-11aa-224c-cb061452c34c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852600963": {
+  "ja": "犯人はこの中にいる - 友達の似顔絵ゲーム",
+  "en": "One of Us Did It: Sketch Game",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/oneofusdidit-site/",
+  "dja": "犯人は、いま一緒にいる誰か",
+  "den": "One of you did it.",
+  "img": {
+   "6852600963.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/3a/91/113a91ab-68ce-1cb2-81c6-d5dab78c1270/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852679844": {
+  "ja": "恋の英会話 - デートで使える一言",
+  "en": "恋の英会話 - デートで使える一言",
+  "pja": "¥200",
+  "pen": "¥200",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/koi-eigo-site/",
+  "dja": "「お疲れさま」を、好きな人に英語で言うなら？",
+  "den": "「お疲れさま」を、好きな人に英語で言うなら？",
+  "img": {
+   "6852679844.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/96/f5/fd96f559-677e-aad0-0ec9-670a7bf3f591/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852681961": {
+  "ja": "接続語トレーニング - 国語の読解力",
+  "en": "接続語トレーニング - 国語の読解力",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/setsuzokugo-site/",
+  "dja": "「だから」「しかし」「つまり」などの接続語（つなぎ言葉）を練習する、小学生向けの国語アプリです",
+  "den": "「だから」「しかし」「つまり」などの接続語（つなぎ言葉）を練習する、小学生向けの国語アプリです",
+  "img": {
+   "6852681961.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/bd/7a/02bd7a17-afc7-92c9-74ae-81f7d7042796/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852692489": {
+  "ja": "宝石クイズ図鑑 - 原石を磨いて当てる",
+  "en": "宝石クイズ図鑑 - 原石を磨いて当てる",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-28",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/hosekiquiz-site/",
+  "dja": "この原石を磨くと、どんな宝石になる？",
+  "den": "この原石を磨くと、どんな宝石になる？",
+  "img": {
+   "6852692489.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/fc/de/befcde5c-9385-fa2e-246e-b2363404bbce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
