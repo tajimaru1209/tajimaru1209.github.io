@@ -9,6 +9,7 @@
 6848701108|除雪と融雪剤散布の作業記録|Log snow and ice work before a claim arrives
 6836324769|留守宅の見回り記録とレポート|Visit logs and reports for home watch
 6837613328|釣りガイドが客に渡す釣行記録|Trip logs for fishing guides and their clients
+6852151246|担当の配達順路を、配りに出る前に覚える|Learn a newspaper round before you ride it, in Japanese
 ## 工事・運転|Construction and driving
 6843240836|黒板入りの工事写真から台帳PDFまで|Site photos with a chalkboard, plus a PDF record
 6848076271|壁に隠れる前の仕事を写真で残す|Keep your electrical work before the drywall goes up
@@ -27,6 +28,7 @@
 6843588531|保育園のおたより作り|Write nursery school newsletters in Japanese
 6843602254|学習塾の講習案内と申込書づくり|Course flyers and sign-up forms for cram schools
 6847120301|代理の先生に渡す授業の引き継ぎ書|Sub plans for the morning you wake up sick
+6843605638|子ども会・PTAのお知らせと集金袋づくり|Notices and fee envelopes for parent groups, in Japanese
 ## デスクワーク|Desk work
 6816673054|音を出さずに集中できるポモドーロ|A silent Pomodoro timer for shared spaces
 6791830433|シンプルで速いスキャナー|A simple, quick document scanner
@@ -34,6 +36,11 @@
 6846359412|英語の社内用語をふつうの言葉に|Turn office jargon into plain English
 6849017586|型から作る漫才の台本|Write a manzai comedy script from proven patterns
 6849367620|印鑑を押す位置が、書類ごとに図で分かる|Where to stamp your seal on Japanese documents
+6849470726|あといくつ売れば黒字か、すぐ分かる|How many more sales until you break even, in Japanese
+6849476741|面接の質問から採点、候補者の比較まで|Interview questions, scoring and comparison, in Japanese
+6849442303|乾杯も締めも朝礼も、そのまま読める原稿|Ready-to-read toasts and short speeches, in Japanese
+6849784423|尊敬語と謙譲語の使い分けが図で分かる|Japanese honorifics explained with diagrams
+6849428685|部長と次長、上はどっち？役職の順番クイズ|Who outranks whom in Japan's companies and services
 
 # learn|学び|Learning|#1f7a4d|漢字、英語、地理、お金。覚え方から工夫した学習アプリ。|Kanji, languages, geography and money, each built around a better way to remember.
 ## 国語・算数|Japanese and maths
@@ -46,11 +53,19 @@
 6829554748|英国Year 4の九九テスト対策|Rehearse England's Year 4 times tables check
 6845813273|英国Year 1のフォニックス確認テスト対策|A calm rehearsal for the Year 1 phonics check
 6839974923|返ってきたテストをヤギに食べさせる|Feed your returned tests to a goat
+6852681961|「だから」「しかし」で、文のつながりをつかむ|Practise Japanese connecting words
+6852048537|親が読んで、子どもに出すなぞなぞ|Japanese riddles for parents to read aloud
 ## 大学受験|University entrance
 6847352513|6大学の入試に出た漢字|Kanji from six Tokyo universities' entrance exams
 6847856704|評論でつまずく重要語を一問一答で|Key terms for modern Japanese essays
 6848048119|前置詞・句動詞・会話表現|English idioms for the Waseda entrance exam
 6789041001|早稲田の入試問題から選んだ漢字|Kanji from past Waseda entrance exams
+6849697385|似た前置詞の使い分けをクイズで|Tell similar English prepositions apart, for Japanese students
+6849763901|平安の恋文を読み解いて覚える古文単語|Classical Japanese words through Heian love letters
+6851909931|古文の助動詞を、縦書きの文のまま練習|Classical Japanese auxiliary verbs, in vertical text
+6852594062|古文の「だれが？」を見抜く|Work out who is acting in classical Japanese
+6849775912|漢文の返り点を、手を動かして覚える|Practise the reading marks of classical Chinese
+6851993732|作品を時代順の本棚に並べて覚える文学史|Shelve Japanese literature in order of its era
 ## ことば|Languages
 6846628669|英文法を、丸暗記からイメージへ|English grammar through images, for Japanese speakers
 6843641694|「くすくす笑う」は英語で？オノマトペで使い分け|English word choice through Japanese sound words
@@ -61,6 +76,9 @@
 6837007319|日本で暮らす人のための、生活の日本語|The Japanese you need to read to live in Japan
 6846638847|日本の中古品の出品説明を読み解く|Read Japanese second-hand listings before you buy
 6848990603|英語の慣用句を、おかしな絵で覚える|English idioms as silly moving pictures
+6852679844|好きな人に、英語でどう言う？|English for dates and romance, for Japanese speakers
+6849737804|関西弁の意味、受け答え、アクセント|Learn the Kansai dialect, accent included
+6848996915|their と there など、同じ音の英単語を区別|Their, there or they're? Sort out sound-alikes
 ## 地理・歴史|Geography and history
 6815045378|アメリカ50州と州都を地図で覚える|All 50 US states and capitals on the map
 6815174628|アメリカ歴代大統領のクイズ|Quiz yourself on every US president
@@ -69,11 +87,23 @@
 6798502341|47都道府県を完全マスター|Master Japan's 47 prefectures
 6832186633|まちの地図から地図記号を探す|Find Japanese map symbols on a town map
 6844595204|合戦と城の場所を地図で当てる|Pinpoint samurai battles and castles on the map
-## お酒|Wine, sake and spirits
+## 生き物・自然・宇宙|Nature and space
+6852068633|写真と鳴き声で当てる動物クイズ|Name animals from photos and calls, in Japanese
+6852336359|散歩で見かけるあの犬の、犬種を当てる|Name the dog breed from a photo, in Japanese
+6852075446|写真で虫の名前を当てる|Name the insect from a photo, in Japanese
+6852051312|写真で海の生き物の名前を当てる|Name sea creatures from photos, in Japanese
+6852048626|毒、牙、とげ。危険な生き物の図鑑とクイズ|A photo guide to dangerous creatures, in Japanese
+6852117987|道ばたや花屋の花を、写真で覚える|Learn flower names from photos, in Japanese
+6852692489|原石を磨いて、どの宝石かを当てる|Polish a rough stone and name the gem, in Japanese
+6852078172|惑星や衛星を、本物の写真で当てる|Name moons, planets and more from real photos
+6851718215|毎朝聞こえる鳥の声を聞き分ける|Learn the birds you hear every morning
+6851750984|夜に聞こえた、あの声の正体を調べる|Work out what you heard in the dark
+## お酒|Wine, beer, sake and spirits
 6848874631|品種も産地も、解きながら覚えるワイン|Learn wine by answering, not memorising
 6848883995|お品書きとラベルが読めるようになる日本酒|Learn to read a sake menu and label
 6848915206|1回2分で身につくウイスキーの知識|Whiskey know-how in two-minute quizzes
 6848916677|原料も産地も分かる焼酎クイズ|Know your shochu by ingredient and region
+6848884535|答えるだけで身につくビールの知識|Learn beer the quick way, by answering
 ## お金・社会人|Money and working life
 6829395859|複利や新NISAの基本をクイズで|Investing basics for Japan, as a quiz
 6837649078|介護・お金・相続を今のうちに|Prepare for your parents' care, money and inheritance
@@ -81,6 +111,7 @@
 6843246942|論理的に考える「型」を身につける|Learn the patterns of logical thinking
 6839197854|どこで計算が合わなくなったかが分かる|A finance calculator that shows where your answer went wrong
 6848101989|恋愛初心者の男性が会話を練習する|First-date conversation practice, in Japanese
+6851395214|米国の高校生が、部活や奉仕活動を記録する|Log clubs, jobs and service for college applications
 
 # play|ゲーム|Games|#c8102e|みんなで1台を回すパーティーゲームから、ひとりで挑む腕試しまで。|Pass-one-phone party games, solo challenges and a few scares.
 ## みんなで遊ぶ|Party games
@@ -91,6 +122,14 @@
 6846132562|1台を回す、お絵かき伝言ゲーム|Drawing telephone on a single phone
 6846135395|友だちの考えをどこまで読めるか|How well do you read your friends' minds?
 6846138971|にわか専門家になりきるインタビュー|Bluff your way through an expert interview
+6852600963|目撃証言だけで描いた似顔絵から、犯人を当てる|Sketch the suspect from a friend's testimony
+6852251339|食べくらべで、違いのわかる舌を決める|A blind taste test for the whole table
+6852379897|眠る竜のそばで、音を立てずにお題をこなす|Do the dares without waking the dragon
+6852272765|割り箸を引くと、命令が現れる王様ゲーム|Draw a chopstick, obey the king, in Japanese
+6852463193|昔の写真に、声で答える大喜利|Caption real old photos out loud, in Japanese
+6852274274|写楽の役者絵で遊ぶ福笑い|Put the face back on a Sharaku print, in Japanese
+6852336095|スマホは薄い氷。割らずに隣へ渡す|Your phone is a sheet of ice. Pass it on
+6852345054|ラクダにしたことを、順番どおりに再現|Repeat everything everyone did to the camel
 ## ひとりで挑む|Solo challenges
 6843629163|地上300mの鉄骨をまっすぐ歩く|Walk a steel beam 300 metres up
 6834834539|すくわれる側の金魚になって逃げる|You're the goldfish. Dodge the scoop
@@ -102,6 +141,10 @@
 6848169374|ドット絵のレトロ野球|Pixel-art baseball with retro sound
 6816559911|ブラックジャックのカウンティング練習|Learn blackjack card counting, skill by skill
 6839569047|カジノポーカーの正しい判断を練習|Practise the right play in casino poker games
+6834776196|チェスの軍と将棋の軍が、同じ盤で戦う|Chess pieces against a shogi army
+6848373987|指先に伝わる手ごたえで金庫を開ける|Crack old safes by feel
+6849700276|毎晩ひとつ、看守が持ってくる難問を見抜く|A nightly dilemma from your prison guard, in Japanese
+6851160856|自分の声で車内放送をする電車ごっこ|Play train conductor with your own voice, in Japanese
 ## 物語・シミュレーション|Stories and simulations
 6837540756|日本のどこかに潜む逃亡者を追う|Track a fugitive hiding somewhere in Japan
 6837235470|本物の地価で、バブル期の土地ころがし|Flip land in bubble-era Japan at real prices
@@ -112,6 +155,18 @@
 6849365321|終電で寝過ごした無人駅の、ホラー・ミステリー|A branching horror mystery at a deserted station, in Japanese
 6849517457|物理の理屈だけで白い部屋を出る脱出ゲーム|Escape strange white rooms using real physics, not codes
 6848183923|自分の部屋で起きる13分のホラー|Thirteen minutes of horror in your own room
+## 推理・怪談ノベル|Mystery and ghost stories
+6849694165|霧の孤島で、証拠を集めて犯人を突きとめる|A whodunit on a fogbound island, in Japanese
+6849694985|台風のペンションで、証言の嘘を見抜く|Catch the liar in a storm-bound lodge, in Japanese
+6849722869|八人のはずの南極基地に、九人いる|Nine people at an Antarctic base meant for eight, in Japanese
+6851107365|白い部屋の六人が、知っていることを出し合う|Six strangers, one sealed white room, in Japanese
+6851893036|閉めた劇場で、遺言をめぐる一人用の人狼|Solo werewolf in a shuttered theatre, in Japanese
+6851893415|取り壊し前夜の小学校で開く、最後の学級会|Solo werewolf at a school reunion, in Japanese
+6852099793|人狼番組に、代役の出演者として座る|You're the stand-in on a live werewolf show, in Japanese
+6849365552|雪の宿で、泊まり客が一人ずつ消えていく|Guests vanish one by one at a snowbound inn, in Japanese
+6851891165|同じ実家に、何度も帰る短い物語|A short story of coming home, again and again, in Japanese
+6849421314|霧原駅の怪談を英語で読む|A horror mystery at a deserted Japanese station
+6849428570|日本の怪談を英語で。破ってはいけない決まりがある|Old Japanese ghost tales, each with one rule to keep
 ## クイズ|Quizzes
 6844280804|年代別に挑むプロ野球の記録|Japanese pro baseball records by era
 6844305865|配色とスタジアムの空撮でクラブを当てる|Name football clubs by colours and stadium views
@@ -168,6 +223,7 @@
 6848091338|お礼状を出し忘れない台帳|Never miss a thank-you note
 6816394623|1台を回してシークレットサンタの抽選|Draw Secret Santa names on one phone
 6829337577|自分の手書き文字で手紙を書く|Turn typing into your own handwriting
+6851421895|写真を1枚選ぶだけの年賀状づくり、宛名印刷も|New Year cards from one photo, for Japan
 ## ペット|Pets
 6829999163|花火や雷を怖がる犬の音慣れ|Help your dog get used to fireworks and thunder
 6832238490|愛犬の寝息と寝言を録る|Hear what your dog sounds like asleep
@@ -190,6 +246,7 @@
 6789848355|歩いた分が食べ物に変わる歩数計|A step counter with a cheering idol
 6829116216|意味のない話を聞きながら眠る|Pointless stories to fall asleep to, in Japanese
 6852168648|イヤホンの中だけで、猫が起こしてくれる仮眠アラーム|A nap alarm of real cats, heard only in your earphones
+6852269338|イヤホンの中だけで、犬が起こしてくれる仮眠アラーム|A nap alarm of barking dogs, heard only in your earphones
 ## スポーツ|Sports
 6796989820|iPhoneを振ってスイングを診断|Swing your iPhone like a bat and get a reading
 6846728694|写真判定で測るスプリントタイマー|A photo-finish sprint timer
@@ -204,10 +261,15 @@
 6837507511|富嶽三十六景を、今の景色に重ねる|Stand where Hokusai stood
 6840257172|ドラマ・映画・アニメのロケ地マップ|Filming locations across Japan
 6834759511|あなたの代わりに歩いてくれる旅人|A traveller who walks across Japan for you
+6849034831|石碑が伝える、その土地の災害の記憶|Monuments that record Japan's past disasters
 ## 屋外の道具|Outdoor tools
 6848701623|金属探知で歩いた場所の記録|A field ledger for metal detecting
 6834963480|カメラを測量用のファインダーに|A field viewfinder for survey work
 6840309265|複雑な駐車標識の残り時間|Decode parking signs and start the clock
+## 旅の準備|Before you travel
+6849595722|子連れで行くオーストラリアの英会話|English for a family trip to Australia, for Japanese speakers
+6849717887|日本の飲食店での注文を、旅の前に練習|Practise a meal in Japan, from door to bill
+6849760180|日本でのふるまいを、歌舞伎役者が判定|Five kabuki actors judge your manners in Japan
 
 # fun|音楽・エンタメ|Music and fun|#b0126b|音で遊ぶ、声で遊ぶ、少しだけ怖がる。役に立たないことも本気で。|Play with sound, get a little spooked, or adopt a rock.
 ## 音楽と言葉|Music and words
@@ -255,6 +317,7 @@
 6843033448|UT・PT・MTの一次試験|Non-destructive testing: UT, PT and MT
 6842046246|計量関係法規と計量管理概論|Certified measurer exam
 6842197469|臭気判定士試験の5科目|Odour assessor exam, all five subjects
+6851102870|音響の技能検定、学科と音の聞き分け|Stage sound skills test, with listening drills
 ## 医療・福祉|Medical and care
 6843567311|臨床工学技士の国家試験|Clinical engineer exam
 6843500167|視能訓練士の国家試験|Orthoptist exam
