@@ -5719,7 +5719,7 @@
   "dja": "終電で寝過ごし、山奥の無人駅「霧原」で降ろされた",
   "den": "終電で寝過ごし、山奥の無人駅「霧原」で降ろされた",
   "img": {
-   "6849365321.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/46/9d/b3469d64-b7bd-e2ab-570b-412514aff1aa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
+   "6849365321.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/38/34/85383439-5feb-6b62-f3c9-abc1a613c4af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg",
    "6849365321-s.jpg": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/0e/9a/700e9a88-6a7b-6f4a-4a67-1fbe97a54588/kirihara_v2_1.jpg/600x1300bb.jpg"
   }
  },
@@ -5749,7 +5749,7 @@
   "dja": "送り主のわからない招待状に呼ばれて、雪の湯治宿「霧乃家」に着いた",
   "den": "送り主のわからない招待状に呼ばれて、雪の湯治宿「霧乃家」に着いた",
   "img": {
-   "6849365552.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/d2/c5/53d2c552-1dd1-1288-c35a-11981e0d1c54/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+   "6849365552.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/6d/08/5d6d08d7-9cb5-3a47-233f-3d2b1733b354/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6849367620": {
@@ -6804,6 +6804,35 @@
    "6852099793.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/bc/31/dbbc31fd-d441-8d34-e823-a82cde4245ab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6852103956": {
+  "ja": "One Room Too Many: Nightmare",
+  "en": "One Room Too Many: Nightmare",
+  "pja": "¥300",
+  "pen": "$1.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/oneroomtoomany-site/",
+  "dja": "A short, surreal nightmare you control with one finger.",
+  "den": "A short, surreal nightmare you control with one finger.",
+  "img": {
+   "6852103956.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/03/ed/2203ed44-c303-5c2c-2293-7b05a7ba9380/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6852117987": {
   "ja": "花の名前クイズ - 写真で当てる135種",
   "en": "花の名前クイズ - 写真で当てる135種",
@@ -6966,6 +6995,35 @@
   "den": "写楽の役者絵で、福笑い",
   "img": {
    "6852274274.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/2b/2c/cd2b2c65-93ee-8da8-e527-66c6f37bff50/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852306690": {
+  "ja": "Wrong Number: Phone Party Game",
+  "en": "Wrong Number: Phone Party Game",
+  "pja": "¥150",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/wrongnumber-site/",
+  "dja": "RIIING!",
+  "den": "RIIING!",
+  "img": {
+   "6852306690.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/7c/79/567c79be-31f7-d785-ca68-bffa7660de25/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
  "6852336095": {
@@ -7215,6 +7273,27 @@
    "6852681961.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/bd/7a/02bd7a17-afc7-92c9-74ae-81f7d7042796/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  },
+ "6852684830": {
+  "ja": "空気圧装置組立て 2級 動く回路図で解く問題集",
+  "en": "空気圧装置組立て 2級 動く回路図で解く問題集",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kukiatsudrill-site/",
+  "dja": "技能検定「空気圧装置組立て」2級の学科試験に向けた問題集です",
+  "den": "技能検定「空気圧装置組立て」2級の学科試験に向けた問題集です",
+  "img": {
+   "6852684830.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/04/62/360462c1-3029-99cf-1a57-3142e76a39ec/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
  "6852692489": {
   "ja": "宝石クイズ図鑑 - 原石を磨いて当てる",
   "en": "宝石クイズ図鑑 - 原石を磨いて当てる",
@@ -7242,6 +7321,406 @@
   "den": "この原石を磨くと、どんな宝石になる？",
   "img": {
    "6852692489.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/fc/de/befcde5c-9385-fa2e-246e-b2363404bbce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852730617": {
+  "ja": "終電後の新宿駅 - ゾンビだらけの駅から脱出",
+  "en": "Shinjuku Exit: Zombie Station",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shudenshinjuku-site/",
+  "dja": "終電が出たあとの新宿駅",
+  "den": "The last train has left Shinjuku Station, and you are still inside.",
+  "img": {
+   "6852730617.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/89/ff/3789ffd9-5aea-35de-975c-9222a71e1eaf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852743461": {
+  "ja": "私服Gメン - スーパーの尾行ゲーム",
+  "en": "私服Gメン - スーパーの尾行ゲーム",
+  "pja": "無料",
+  "pen": "無料",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shifukugmen-site/",
+  "dja": "あなたは、スーパーの私服Gメンです",
+  "den": "あなたは、スーパーの私服Gメンです",
+  "img": {
+   "6852743461.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/16/38/f91638b2-cf8b-17e6-f9c8-79a10556c809/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852758494": {
+  "ja": "さかのぼる電車 - 昭和への間違い探し",
+  "en": "さかのぼる電車 - 昭和への間違い探し",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/sakanoborudensha-site/",
+  "dja": "1両進むごとに、10年戻る",
+  "den": "1両進むごとに、10年戻る",
+  "img": {
+   "6852758494.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/f6/92/d7f6929e-c79c-693d-74f7-34e58e86c39f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852760477": {
+  "ja": "かずのバス - たしざんとくり上がり",
+  "en": "かずのバス - たしざんとくり上がり",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kazubus-site/",
+  "dja": "バスの席は、ぜんぶで10こ",
+  "den": "バスの席は、ぜんぶで10こ",
+  "img": {
+   "6852760477.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/7f/77/4a7f77d0-dc86-3b9e-961d-d4dd617f4303/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852772273": {
+  "ja": "ケービング - リアルな洞窟探検",
+  "en": "Caving: Realistic Cave Sim",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/caving-site/",
+  "dja": "地図のない洞窟に、ひとりで入る",
+  "den": "An unmapped cave.",
+  "img": {
+   "6852772273.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/16/63/4a166341-3563-cbce-4b16-0efc5fa26da8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852912480": {
+  "ja": "都西大学ゾンビ学園祭 - 講堂まで逃げろ",
+  "en": "都西大学ゾンビ学園祭 - 講堂まで逃げろ",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/zombiegakuensai-site/",
+  "dja": "学園祭の夕方",
+  "den": "学園祭の夕方",
+  "img": {
+   "6852912480.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/57/44/1a5744e5-b980-e840-e2fd-da38a1a24d46/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852922447": {
+  "ja": "ひらがな・カタカナ練習 - もじでへんしん",
+  "en": "ひらがな・カタカナ練習 - もじでへんしん",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/mojihenshin-site/",
+  "dja": "「くま」に「る」を入れると、「くるま」",
+  "den": "「くま」に「る」を入れると、「くるま」",
+  "img": {
+   "6852922447.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/d5/fc/60d5fc0d-c623-8d81-efcd-9cc6decab56c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852939793": {
+  "ja": "入試の試験会場 - 本番の流れで解く",
+  "en": "入試の試験会場 - 本番の流れで解く",
+  "pja": "¥180",
+  "pen": "¥180",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/shikenkaijo-site/",
+  "dja": "手元の過去問を、本番の試験会場で解く",
+  "den": "手元の過去問を、本番の試験会場で解く",
+  "img": {
+   "6852939793.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/a1/aa/76a1aa1d-1a96-0f93-5832-312623fb24b2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852964704": {
+  "ja": "高速道路の予習 - 東京の合流と分岐を3Dで練習",
+  "en": "高速道路の予習 - 東京の合流と分岐を3Dで練習",
+  "pja": "¥380",
+  "pen": "¥380",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6017,
+  "genre": "Education",
+  "site": "https://tajimaru1209.github.io/kosokuyoshu-site/",
+  "dja": "明日走る高速道路を、前の晩に走っておく",
+  "den": "明日走る高速道路を、前の晩に走っておく",
+  "img": {
+   "6852964704.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/8a/64/218a644e-9fca-e18c-cd8c-25ed0ddbc2ec/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852973631": {
+  "ja": "新宿駅で鬼ごっこ - 追う・逃げる3Dゲーム",
+  "en": "新宿駅で鬼ごっこ - 追う・逃げる3Dゲーム",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shinjukuoni-site/",
+  "dja": "新宿駅を走り回る、3Dの鬼ごっこです",
+  "den": "新宿駅を走り回る、3Dの鬼ごっこです",
+  "img": {
+   "6852973631.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/40/ef/f140ef3a-637f-d71b-df27-df6741c5774b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852988653": {
+  "ja": "富士山 3D登山 - 九合目から頂上へ",
+  "en": "富士山 3D登山 - 九合目から頂上へ",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6003,
+  "genre": "Travel",
+  "site": "https://tajimaru1209.github.io/fujiclimb-site/",
+  "dja": "富士山の富士宮ルートを、九合目の手前から頂上まで歩けるアプリです",
+  "den": "富士山の富士宮ルートを、九合目の手前から頂上まで歩けるアプリです",
+  "img": {
+   "6852988653.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/ae/eb/09aeeb91-39fc-462a-6fd6-f17e05888c9b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6852990274": {
+  "ja": "渋谷スクランブル鬼ごっこ - 夜の街を逃げる3Dゲーム",
+  "en": "渋谷スクランブル鬼ごっこ - 夜の街を逃げる3Dゲーム",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shibuyaoni-site/",
+  "dja": "夜の渋谷を走り回る、3Dの鬼ごっこです",
+  "den": "夜の渋谷を走り回る、3Dの鬼ごっこです",
+  "img": {
+   "6852990274.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/d8/9a/2bd89a56-ceee-c693-4554-6f971890ef5b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853004652": {
+  "ja": "廃校の肝試し - 深夜の学校を歩く3Dホラー",
+  "en": "After Hours School: 3D Horror",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/haikoukimodameshi-site/",
+  "dja": "深夜二時",
+  "den": "2 a.m.",
+  "img": {
+   "6853004652.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/b5/ac/2fb5ace2-f9da-3400-ef81-0c8139c9d8e6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853037320": {
+  "ja": "間取りが合わない家 - 隠し部屋を探す3D",
+  "en": "Hidden Rooms: Japanese House",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/ninjahouse-site/",
+  "dja": "外から見た家と、中を歩いた家",
+  "den": "Walk around the house.",
+  "img": {
+   "6853037320.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/6e/9c/ca6e9c33-619b-25a8-72b4-f598ff2ab2e3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853037535": {
+  "ja": "となりの地下室 - 友だちを助ける3Dホラー",
+  "en": "The Basement Next Door: Horror",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-29",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/tonarichika-site/",
+  "dja": "リクトが帰ってこない",
+  "den": "Riku never came home.",
+  "img": {
+   "6853037535.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/e2/e2/44e2e2ae-7128-7405-5e73-2bd1e60f3f33/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
  }
 }
