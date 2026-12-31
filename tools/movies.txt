@@ -1,6 +1,8 @@
 # 動画コーナー（Movies）に出すアプリ。上から順に並ぶ。書き方：アプリ番号|日本語の一言|英語の一言|出典（要るときだけ）
 # 動画は movies/番号-ja.mp4（日本語版）と movies/番号-en.mp4（英語版）、表紙は同じ名前の .jpg。片方だけでもよい
 # 「日本向け」には日本語版があるもの、「海外向け」には英語版があるものだけが出る。「すべて」は日本語版があるもの
+6852973631|人混みにまぎれるか、走って逃げるか|Hide in the crowd, or run|「新宿駅周辺屋内地図データ」（国土交通省）を加工して作成。実在の駅や鉄道会社とは関係のないゲームです
+6852964704|明日走る合流と分岐を、前の晩に|Practise Tokyo expressway merges the night before|道路の線：© OpenStreetMap contributors（ODbL）／建物：国土交通省 PLATEAU を加工
 6849517457|見えている扉は、ニセモノ|The door you can see is a fake
 6837234141|西新宿の80年を、空から早送り|80 years of Shinjuku from above|出典：国土地理院撮影の空中写真・全国最新写真（地理院タイル、一部 GRUS画像 © Axelspace）を加工して作成
 6843629163|地上300mの鉄骨を、歩く|Walk a steel beam 300 metres up
