@@ -7722,5 +7722,366 @@
   "img": {
    "6853037535.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/e2/e2/44e2e2ae-7128-7405-5e73-2bd1e60f3f33/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
   }
+ },
+ "6853046733": {
+  "ja": "昆虫採集 - 本物の写真で虫とり",
+  "en": "昆虫採集 - 本物の写真で虫とり",
+  "pja": "¥300",
+  "pen": "$1.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/konchusaishu-site/",
+  "dja": "本物の写真の林で、虫とりをしよう",
+  "den": "本物の写真の林で、虫とりをしよう",
+  "img": {
+   "6853046733.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/3d/98/fe3d98d5-fa52-2d2e-0741-6528ed9af7a0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853071135": {
+  "ja": "Bugle Calls: Camp Schedule",
+  "en": "Bugle Calls: Camp Schedule",
+  "pja": "$0.99",
+  "pen": "$0.99",
+  "stores": [
+   "us"
+  ],
+  "m": [
+   "en"
+  ],
+  "date": "2026-12-30",
+  "gid": 6002,
+  "genre": "Utilities",
+  "site": "https://tajimaru1209.github.io/buglecalls-site/",
+  "dja": "Set the day once.",
+  "den": "Set the day once.",
+  "img": {
+   "6853071135.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/4d/25/994d2569-4f21-7746-01e9-bb0ed50b1e27/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853091948": {
+  "ja": "巨大駅の私服警官 - 犯人を追う3D",
+  "en": "巨大駅の私服警官 - 犯人を追う3D",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/ekikeiji-site/",
+  "dja": "あなたは、巨大な駅で働く私服警官です",
+  "den": "あなたは、巨大な駅で働く私服警官です",
+  "img": {
+   "6853091948.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/c1/40/acc140b9-7e62-dd3e-896c-cd25f70040b2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853130915": {
+  "ja": "昭和のおつかい - 商店街を歩く3D",
+  "en": "昭和のおつかい - 商店街を歩く3D",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/showaotsukai-site/",
+  "dja": "昭和45年（1970年）",
+  "den": "昭和45年（1970年）",
+  "img": {
+   "6853130915.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/d4/ea/dbd4ea94-e872-af9d-dacd-dc06c31332a6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853132859": {
+  "ja": "麻雀点数計算 - 自分でできる練習つき",
+  "en": "麻雀点数計算 - 自分でできる練習つき",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6002,
+  "genre": "Utilities",
+  "site": "https://tajimaru1209.github.io/mahjong-tensu-site/",
+  "dja": "牌を押すと、麻雀の点数がすぐに出る点数計算アプリです",
+  "den": "牌を押すと、麻雀の点数がすぐに出る点数計算アプリです",
+  "img": {
+   "6853132859.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/6a/cb/d36acb73-b11a-b42a-51b7-0de7469d0ce9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853136078": {
+  "ja": "改札ごっこ - 切符とバスのボタン",
+  "en": "改札ごっこ - 切符とバスのボタン",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/kaisatsugokko-site/",
+  "dja": "切符を入れると、中をするする走って、ガチャンと穴があいて、反対側からぽんっ",
+  "den": "切符を入れると、中をするする走って、ガチャンと穴があいて、反対側からぽんっ",
+  "img": {
+   "6853136078.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/16/a2/8b16a26f-4dec-58d6-ca9e-dad7a67f6b94/AppIcon-0-0-1x_U007epad-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853164116": {
+  "ja": "リバーシのコツ",
+  "en": "Reversi Tips: Learn to Win",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/reversikotsu-site/",
+  "dja": "たくさん返したのに、最後は負けていた",
+  "den": "You flipped the most discs all game, and still lost.",
+  "img": {
+   "6853164116.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/44/c3/7344c393-1edc-f0c9-6a03-02cfa3cc8035/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853164925": {
+  "ja": "巨大迷路からの脱出 - 印をつけて進む3D",
+  "en": "巨大迷路からの脱出 - 印をつけて進む3D",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/meirodasshutsu-site/",
+  "dja": "気がつくと、迷路の真ん中にいた",
+  "den": "気がつくと、迷路の真ん中にいた",
+  "img": {
+   "6853164925.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/e7/45/dce74510-553a-099b-ed9e-7ba4ca1a02cc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853366109": {
+  "ja": "いじめを止めろ - 学校で味方を増やす3D",
+  "en": "いじめを止めろ - 学校で味方を増やす3D",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/mikata-site/",
+  "dja": "昼休み",
+  "den": "昼休み",
+  "img": {
+   "6853366109.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/c8/e3/b1c8e3ea-fbb1-71c7-712e-203aee904609/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853375291": {
+  "ja": "雪かき出勤",
+  "en": "Shovel Out: Snow Day",
+  "pja": "無料",
+  "pen": "Free",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/shovelout-site/",
+  "dja": "朝6時30分",
+  "den": "6:30 a.m.",
+  "img": {
+   "6853375291.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/21/5d/b8215df7-051d-f0a4-85eb-8513799df997/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853381193": {
+  "ja": "最後の一周 - 観覧車の殺人",
+  "en": "最後の一周 - 観覧車の殺人",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/saigonoisshu-site/",
+  "dja": "誰も降りられない観覧車",
+  "den": "誰も降りられない観覧車",
+  "img": {
+   "6853381193.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/6d/6b/e26d6b50-e70f-783e-603b-c3a950ebaf23/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853390223": {
+  "ja": "霧原放送",
+  "en": "霧原放送",
+  "pja": "¥100",
+  "pen": "$0.49",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/kirihara-hoso-site/",
+  "dja": "八月十六日、送り盆の夜",
+  "den": "八月十六日、送り盆の夜",
+  "img": {
+   "6853390223.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/d1/03/61d10390-17aa-4bb1-db54-9485ae4fd29d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853411604": {
+  "ja": "人混みの宇宙人 - 化けた姿を見破る3D",
+  "en": "Not Quite Human: Alien Hunt 3D",
+  "pja": "¥100",
+  "pen": "$0.99",
+  "stores": [
+   "us",
+   "jp",
+   "gb",
+   "au",
+   "ca",
+   "nz",
+   "de",
+   "nl",
+   "fr"
+  ],
+  "m": [
+   "jp",
+   "en"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/hitogomi-alien-site/en.html",
+  "dja": "いつもの街の、いつもの人混み",
+  "den": "An ordinary town.",
+  "img": {
+   "6853411604.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/74/47/f5744793-7ef3-32c6-4435-d3193ac7bbf5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
+ },
+ "6853413534": {
+  "ja": "ヤンキー撃退 - 商店街を取り返す3D",
+  "en": "ヤンキー撃退 - 商店街を取り返す3D",
+  "pja": "¥100",
+  "pen": "¥100",
+  "stores": [
+   "jp"
+  ],
+  "m": [
+   "jp"
+  ],
+  "date": "2026-12-30",
+  "gid": 6014,
+  "genre": "Games",
+  "site": "https://tajimaru1209.github.io/yankee-site/",
+  "dja": "ひさしぶりに帰ったら、姉の店がヤンキーに閉められていた",
+  "den": "ひさしぶりに帰ったら、姉の店がヤンキーに閉められていた",
+  "img": {
+   "6853413534.jpg": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/00/2a/3f002acb-1f9f-f590-e8fc-196195ade76c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/192x192bb.jpg"
+  }
  }
 }
